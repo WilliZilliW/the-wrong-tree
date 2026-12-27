@@ -55,6 +55,34 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - After the choice, write a style guide with reference images and fixed prompts so characters and rooms stay consistent.
 - Make one finished-quality scene before producing the rest. It sets the bar for style and workload.
 
+## Role models
+
+These guide humour and gameplay, not the look. The art style is decided by the style test.
+
+Main models:
+
+- *Monkey Island 1-2* and *Simon the Sorcerer*: an overconfident hero nobody takes seriously, dry dialogue, funny replies to almost every action, item puzzles.
+
+Modern models:
+
+- *Return to Monkey Island* (2022): clear goals, a to-do list, a built-in hint system and simple mouse controls. Our benchmark for approachability.
+- *The Procession to Calvary* (2020): deadpan absurdity with dignified old figures. We must stand apart from it with our own world, tree people and a longer continuous story.
+- *Lost in Play* (2022): expressive animation and visual jokes that work without words.
+
+Also useful:
+
+- *Day of the Tentacle*: silly but consistent puzzle logic.
+- *Discworld*: satire of a whole society. Also a warning about puzzles that are too obscure.
+
+What this means in practice:
+
+- Almost every object and wrong combination has its own funny response.
+- Dialogue choices are jokes in themselves, and the player can try them all without being punished.
+- The player cannot die or get stuck.
+- The current goal is always visible, and hints go from a nudge to the full answer.
+- Text can be skipped, and double-clicking an exit moves there quickly.
+- Learn from these games, but never copy their characters, jokes, puzzles, names or art.
+
 ## Design principles
 
 - A wrong solution always earns a joke, never just "that doesn't work".
