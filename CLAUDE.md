@@ -25,12 +25,20 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - As a messenger the hero visits strange lands, one per chapter.
 - A land of vain monkeys, where he makes wigs fashionable.
 
+## Decisions
+
+- Tech: TypeScript + Phaser + Vite.
+- Developed in parallel with `a-hundred-years-of-night`. Both games use the same base.
+- Keep the shared base (hotspots, inventory, dialogue, saves, hints) in `src/engine/`, with no game-specific content in it.
+
 ## Art
 
 - Goal: graphics are a main selling point. High-quality, detailed scenes with one consistent style.
 - Every scene is built in layers so it can have depth, light and ambient movement.
 - Art loads per chapter so the browser game still starts fast.
-- Style is not yet decided. Proposed: a lush hand-painted storybook look with a hint of 18th-century engravings, warm light and expressive tree characters.
+- Art is made with AI.
+- Style test first: make the tree court in three styles and compare them in the browser: painted storybook, 18th-century engraving come to life, drawn animation with clear outlines.
+- After the choice, write a style guide with reference images and fixed prompts so characters and rooms stay consistent.
 - Make one finished-quality scene before producing the rest. It sets the bar for style and workload.
 
 ## Design principles
@@ -47,9 +55,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 
 ## Open questions
 
-- Engine or tech (proposed: trial the first milestone with quest'n'click at a pinned version, fall back to TypeScript + Phaser; not yet decided)
-- Final art style, and who makes the art
-- Whether the engine can deliver the lighting, layers and effects the art needs (test this in the first milestone)
+- Final art style (chosen after the style test)
 - The hero's name (the book's name would reveal the source)
 - Whether games based on the book already exist
 - Whether the title is already used by another game
