@@ -39,6 +39,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 ## Decisions
 
 - Tech: TypeScript + Phaser + Vite.
+- The hero is Nicholas Climb. The name nods to the book's hero without naming him. Running joke: he introduces himself with dignity ("Climb. Nicholas Climb.") and the trees hear a threat.
 - Developed in parallel with `a-hundred-years-of-night`. Both games use the same base.
 - Keep the shared base (hotspots, inventory, dialogue, saves, hints) in `src/engine/`, with no game-specific content in it.
 
@@ -99,7 +100,6 @@ What this means in practice:
 ## Open questions
 
 - Final art style (chosen after the style test)
-- The hero's name (the book's name would reveal the source)
 - Whether games based on the book already exist (none found in a quick search)
 - Whether the title is already used by another game
 - Where to publish (e.g. itch.io or GitHub Pages)
