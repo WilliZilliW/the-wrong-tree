@@ -6,11 +6,12 @@ Working title. The game, code, comments and docs are in English. Talk with Vili 
 
 - Genre: humorous point-and-click adventure
 - Platform: browser game, desktop first (mouse). Touch is a bonus, not a requirement.
+- Scope: a full-length adventure with one continuous story, not a short casual game. Target length is not yet decided (proposed: 5-8 hours).
 - Source: Ludvig Holberg, *Nicolai Klimii iter subterraneum* (1741). Do not name the book in the title, README or store texts.
 - Hook: everything we consider clever is embarrassing down there. The player learns each land's backwards logic and exploits it.
-- Structure: each land is its own chapter, so chapters can be released one at a time.
+- Structure: each land is a chapter of one complete game. Items, characters and consequences carry over between chapters.
 
-## First goal: the opening scene
+## First milestone (not the whole game): the opening scene
 
 1. The hero flees an angry bull and climbs the nearest tree.
 2. The tree is the wife of a town dignitary. He is arrested.
@@ -38,7 +39,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 
 ## Open questions
 
-- Engine or tech (proposed: TypeScript + Phaser, not yet decided)
+- Engine or tech (proposed: trial the first milestone with quest'n'click at a pinned version, fall back to TypeScript + Phaser; not yet decided)
 - Art style
 - The hero's name (the book's name would reveal the source)
 - Whether games based on the book already exist
