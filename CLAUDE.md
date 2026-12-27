@@ -1,0 +1,44 @@
+# The Wrong Tree: plan
+
+Working title. The game, code, comments and docs are in English. Talk with Vili in Finnish.
+
+## The game
+
+- Genre: humorous point-and-click adventure
+- Source: Ludvig Holberg, *Nicolai Klimii iter subterraneum* (1741). Do not name the book in the title, README or store texts.
+- Hook: everything we consider clever is embarrassing down there. The player learns each land's backwards logic and exploits it.
+- Structure: each land is its own chapter, so chapters can be released one at a time.
+
+## First goal: the opening scene
+
+1. The hero flees an angry bull and climbs the nearest tree.
+2. The tree is the wife of a town dignitary. He is arrested.
+3. In court, a quick answer is taken as stupidity. The player collects ways to stall: a yawn, a long pause, a pointless note.
+4. He is released and, because of his fast legs, given a job as a messenger.
+
+Done when the scene can be played start to finish on a phone. Placeholder art is fine.
+
+## Later
+
+- As a messenger the hero visits strange lands, one per chapter.
+- A land of vain monkeys, where he makes wigs fashionable.
+
+## Design principles
+
+- A wrong solution always earns a joke, never just "that doesn't work".
+- Puzzle logic is odd but consistent: the clue is always visible before the solution.
+- No pixel hunting: touch targets are big enough for a finger.
+
+## Rights
+
+- Use the original work or a translation that is certainly in the public domain. Newer translations have their own rights.
+- Write all game text from scratch.
+- Check details against the original before relying on them. This plan was written without consulting the text.
+
+## Open questions
+
+- Engine or tech
+- Art style
+- The hero's name (the book's name would reveal the source)
+- Whether games based on the book already exist
+- Whether the title is free on Google Play
