@@ -50,6 +50,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - Art is made with AI, without new subscriptions or paid APIs. Use free tools only.
 - Style test first: make the opening scene in several styles and compare them in the browser: 18th-century engraving (front-runner), painted storybook, drawn animation with clear outlines.
 - Engraving style: cut-out collage of public-domain engravings, coloured and animated like paper puppets. The humour comes from stiff, dignified figures behaving absurdly. Check and record the licence of every source image.
+- The best style reference is the set of 1845 plates in `docs/source/illustrations-1845/`: img02, img15, img18, img24, img27 and img32.
 - What the test must answer: is it funny in motion, do faces show emotion, and do hotspots stand out from the dense line work?
 - After the choice, write a style guide with reference images and fixed prompts so characters and rooms stay consistent.
 - Make one finished-quality scene before producing the rest. It sets the bar for style and workload.
@@ -64,12 +65,13 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 
 - Use the original work or a translation that is certainly in the public domain. Newer translations have their own rights.
 - Write all game text from scratch.
-- Check details against the original before relying on them. This plan was written without consulting the text.
+- The complete source text is in `docs/source/`. Read `docs/research.md` before designing scenes, puzzles or art, and check details against the text.
+- `docs/` is background material. Never ship it with the game.
 
 ## Open questions
 
 - Final art style (chosen after the style test)
 - The hero's name (the book's name would reveal the source)
-- Whether games based on the book already exist
+- Whether games based on the book already exist (none found in a quick search)
 - Whether the title is already used by another game
 - Where to publish (e.g. itch.io or GitHub Pages)
