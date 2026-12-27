@@ -37,7 +37,9 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - Every scene is built in layers so it can have depth, light and ambient movement.
 - Art loads per chapter so the browser game still starts fast.
 - Art is made with AI, without new subscriptions or paid APIs. Use free tools only.
-- Style test first: make the tree court in different styles and compare them in the browser: painted storybook, drawn animation with clear outlines. No engraving style.
+- Style test first: make the opening scene in several styles and compare them in the browser: 18th-century engraving (front-runner), painted storybook, drawn animation with clear outlines.
+- Engraving style: cut-out collage of public-domain engravings, coloured and animated like paper puppets. The humour comes from stiff, dignified figures behaving absurdly. Check and record the licence of every source image.
+- What the test must answer: is it funny in motion, do faces show emotion, and do hotspots stand out from the dense line work?
 - After the choice, write a style guide with reference images and fixed prompts so characters and rooms stay consistent.
 - Make one finished-quality scene before producing the rest. It sets the bar for style and workload.
 
