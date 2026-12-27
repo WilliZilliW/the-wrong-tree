@@ -2,6 +2,17 @@
 
 Working title. The game, code, comments and docs are in English. Talk with Vili in Finnish.
 
+## Quality before speed
+
+The end result matters more than finishing quickly. Take no shortcuts, however much work there is.
+
+- Do the whole job. Do not trim scope, simplify a puzzle or lower the art quality to finish sooner.
+- If something turns out too big for one session, split it into steps and list what is left. Do not deliver a thinner version.
+- Placeholders are allowed only as a step on the way. Mark each one and keep a list until it is replaced.
+- Say plainly what is unfinished, untested or not good enough. Never call partial work done.
+- Before calling something done, play it through in a browser, look at it critically and fix what falls short.
+- If a real compromise seems necessary, ask Vili first.
+
 ## The game
 
 - Genre: humorous point-and-click adventure
