@@ -5,6 +5,7 @@ Working title. The game, code, comments and docs are in English. Talk with Vili 
 ## The game
 
 - Genre: humorous point-and-click adventure
+- Platform: browser game, desktop first (mouse). Touch is a bonus, not a requirement.
 - Source: Ludvig Holberg, *Nicolai Klimii iter subterraneum* (1741). Do not name the book in the title, README or store texts.
 - Hook: everything we consider clever is embarrassing down there. The player learns each land's backwards logic and exploits it.
 - Structure: each land is its own chapter, so chapters can be released one at a time.
@@ -16,7 +17,7 @@ Working title. The game, code, comments and docs are in English. Talk with Vili 
 3. In court, a quick answer is taken as stupidity. The player collects ways to stall: a yawn, a long pause, a pointless note.
 4. He is released and, because of his fast legs, given a job as a messenger.
 
-Done when the scene can be played start to finish on a phone. Placeholder art is fine.
+Done when the scene can be played start to finish in a desktop browser. Placeholder art is fine.
 
 ## Later
 
@@ -27,7 +28,7 @@ Done when the scene can be played start to finish on a phone. Placeholder art is
 
 - A wrong solution always earns a joke, never just "that doesn't work".
 - Puzzle logic is odd but consistent: the clue is always visible before the solution.
-- No pixel hunting: touch targets are big enough for a finger.
+- No pixel hunting: hotspots are generous and highlight on hover.
 
 ## Rights
 
@@ -37,8 +38,9 @@ Done when the scene can be played start to finish on a phone. Placeholder art is
 
 ## Open questions
 
-- Engine or tech
+- Engine or tech (proposed: TypeScript + Phaser, not yet decided)
 - Art style
 - The hero's name (the book's name would reveal the source)
 - Whether games based on the book already exist
-- Whether the title is free on Google Play
+- Whether the title is already used by another game
+- Where to publish (e.g. itch.io or GitHub Pages)
