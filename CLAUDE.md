@@ -42,6 +42,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - The hero is Nicholas Climb. The name nods to the book's hero without naming him. Running joke: he introduces himself with dignity ("Climb. Nicholas Climb.") and the trees hear a threat.
 - Developed in parallel with `a-hundred-years-of-night`. Both games use the same engine, which is a repository of its own (see "The engine").
 - The repository is public. Commits are made as `WilliZilliW` with GitHub's hidden address, set in this repository's own git config, never with a work address or any other name, also not as a co-author in the message. The submodule `src/engine` has a git config of its own: check both in a new clone with `git config --local user.email`.
+- Test versions are published on GitHub Pages, in the same way as `a-hundred-years-of-night`. Decided by Vili on 28 December 2026.
 
 ## The engine
 
@@ -122,4 +123,4 @@ The rules for puzzles, structure, interface, texts, hints and access are in `src
 - Final art style (chosen after the style test)
 - Whether games based on the book already exist (none found in a quick search)
 - Whether the title is already used by another game
-- Where to publish (e.g. itch.io or GitHub Pages)
+- Where to publish the finished game (e.g. itch.io). Until then the test versions are on GitHub Pages.
