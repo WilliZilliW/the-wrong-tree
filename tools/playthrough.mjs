@@ -5,7 +5,8 @@ import { open } from './play.mjs';
  * Plays the opening scene from the first click to the last with a mouse, and saves pictures on the way.
  * node tools/playthrough.mjs [folder for the pictures] [url]
  *
- * `FILM=1` also saves a picture every half second, so that what moves can be looked at afterwards.
+ * `FILM=1` also saves a picture every half second, so that what moves can be looked at afterwards. `LOOK=Painted` plays
+ * it in another look than the first.
  */
 const folder = process.argv[2] ?? 'screenshots';
 const url = process.argv[3] ?? 'http://localhost:5173/';
@@ -20,6 +21,16 @@ try {
   await shot('title');
   await game.begin();
   await game.settle();
+  const look = () => game.run('document.querySelector(".hud-look").textContent');
+  for (let i = 0; process.env.LOOK && (await look()) !== process.env.LOOK; i++) {
+    if (i > 5) throw new Error(`There is no look called ${process.env.LOOK}`);
+    const before = await look();
+    await game.press('l');
+    await game.until(
+      `(() => { const now = document.querySelector(".hud-look").textContent; return now !== ${JSON.stringify(before)} && !now.includes("%") && !running.busy; })()`,
+      60_000,
+    );
+  }
   await shot('meadow');
   // The rope holds him, whatever he does.
   await game.spot('road', 'lady', 'rope-end', 'bull', 'trees', 'me');

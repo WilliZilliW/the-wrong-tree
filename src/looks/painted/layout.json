@@ -101,6 +101,27 @@
         { "names": ["clerk/near-root/plain"], "at": [447, 665], "size": [220, 120] }
       ]
     },
+    "five": {
+      "scale": 0.5999999999999996,
+      "parts": [
+        { "names": ["oak/trunk/plain"], "at": [16, 16], "size": [300, 524] },
+        { "names": ["oak/crown/plain"], "at": [212, 16], "size": [520, 524] },
+        { "names": ["fir/trunk/plain"], "at": [540, 16], "size": [300, 524] },
+        { "names": ["fir/crown/plain"], "at": [736, 16], "size": [520, 524] },
+        { "names": ["judge-open/trunk/plain"], "at": [1064, 16], "size": [440, 472] },
+        { "names": ["judge-open/fronds/plain"], "at": [16, 346], "size": [600, 380] },
+        { "names": ["oak/far-hand/plain"], "at": [392, 346], "size": [220, 220] },
+        { "names": ["oak/near-hand/plain"], "at": [540, 346], "size": [220, 220] },
+        { "names": ["fir/far-hand/plain"], "at": [688, 346], "size": [220, 220] },
+        { "names": ["fir/near-hand/plain"], "at": [836, 346], "size": [220, 220] },
+        { "names": ["oak/far-arm/plain", "oak/near-arm/plain"], "at": [984, 346], "size": [120, 200] },
+        { "names": ["fir/far-arm/plain", "fir/near-arm/plain"], "at": [1072, 346], "size": [120, 200] },
+        { "names": ["oak/far-root/plain"], "at": [1160, 346], "size": [220, 120] },
+        { "names": ["oak/near-root/plain"], "at": [16, 590], "size": [220, 120] },
+        { "names": ["fir/far-root/plain"], "at": [164, 590], "size": [220, 120] },
+        { "names": ["fir/near-root/plain"], "at": [312, 590], "size": [220, 120] }
+      ]
+    },
     "hero": {
       "scale": 1.1,
       "parts": [

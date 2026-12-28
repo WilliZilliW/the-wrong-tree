@@ -149,8 +149,9 @@ export function bull(b: Brush, hide: string, dark: string, horn: string): DrawnP
               ctx.fill(oval(x + 1, 27, 5, 6));
             }
             if (how === 'open') {
+              // Heavy lids, no larger than the eyes.
               ctx.fillStyle = hide;
-              ctx.fill(path('M12 8 L78 8 L78 22 L12 22Z'));
+              ctx.fill(path('M13 22 C13 8 39 8 39 22Z M51 22 C51 8 77 8 77 22Z'));
               b.line(ctx, path('M14 22 L38 22 M52 22 L76 22'), 4);
             }
             if (how === 'cross') b.line(ctx, path('M8 8 L38 21 M82 8 L52 21'), 7);

@@ -12,7 +12,7 @@ const folder = process.argv[2] ?? 'screenshots';
 const url = process.argv[3] ?? 'http://localhost:5173/';
 mkdirSync(folder, { recursive: true });
 /** The names on the button, in the order in which they come. */
-const LOOKS = ['Engraved', 'Drawn'];
+const LOOKS = ['Engraved', 'Painted', 'Drawn'];
 
 const targetSizes = (game) =>
   game.run(`[...document.querySelectorAll('.hotspots [data-id], .hud-button:not([hidden]), .item')].map((e) => {

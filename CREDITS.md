@@ -6,6 +6,7 @@ Everything that was not made for this game gets a line here, with source and lic
 |---|---|---|---|
 | Phaser 4 | https://phaser.io, npm `phaser` | MIT | The picture on the screen |
 | Adventure engine | https://github.com/WilliZilliW/adventure-engine | Our own | Everything under the story |
+| FLUX.2 klein 4B, by Black Forest Labs | https://huggingface.co/black-forest-labs/FLUX.2-klein-4B | Apache-2.0 | The look "Painted": a tool, run on our own computer. It paints over our own drawings. The model does not come with the game |
 
 There are no fonts and no sounds in the game yet. The text uses the book fonts of the computer it is played on.
 
@@ -41,6 +42,10 @@ From a herbal, *I discorsi di M. Pietro Andrea Matthioli*, printed by V. Valgris
 | 419 | The palm: the crown, the trunk and the dates of the judge |
 
 What is not from a print, such as rooms, furniture, clothes of the trees and small things, is drawn by our own code in the manner of an engraving.
+
+## The look "Painted"
+
+Our own drawings, painted over by the model named above on our own computer, and cut out again. No picture by anybody else is given to the model. The words, the seeds and the order of things are in `art/painted/`. The faces are drawn by our own code.
 
 ## Made for this game
 

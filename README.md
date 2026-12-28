@@ -4,7 +4,7 @@ A humorous point-and-click adventure for a desktop browser.
 
 A penniless student falls into a world inside the Earth, where the trees walk, talk and consider themselves highly civilised. Then he climbs the wrong one.
 
-Status: the opening scene can be played from start to finish. The look of the game is not decided: the button in the upper right corner, or the key L, changes it. There are no sounds yet.
+Status: the opening scene can be played from start to finish. The look of the game is not decided: the button in the upper right corner, or the key L, changes between three ([what was learned from them](docs/style-test.md)). There are no sounds yet.
 
 ## Playing it on your own computer
 

@@ -44,5 +44,5 @@ for job in jobs:
             guidance_scale=1.0,
             generator=torch.Generator().manual_seed(job["seed"]),
         ).images[0]
-    painting.save(job["out"])
+    painting.save(job["out"], quality=95, method=6)
     print(job["out"], round(time.time() - start), "s", flush=True)

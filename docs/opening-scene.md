@@ -258,3 +258,5 @@ Where the scene differs from the plan above, and why.
 - **The sun** hangs in the middle of the land overhead and has a face in the engraved look.
 - **The engine** went to v0.3.0: a face made of a whole print needs lids and lips of its own for every expression.
 - **The storybook look** is painted after all: a free model runs on our own computer and paints over our drawings. See `CREDITS.md` and `art/painted/paint.py`.
+- **Many answers** (four or more) stand in two columns, so that they do not cover the faces of those who are talking.
+- **The looks** were compared in [style-test.md](style-test.md).

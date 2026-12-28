@@ -1,6 +1,6 @@
 [
  {
-  "out": "paintings/p-court.png",
+  "out": "paintings/p-court.webp",
   "images": [
    "sources/place-court.png"
   ],
@@ -10,7 +10,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-one.png",
+  "out": "paintings/p-one.webp",
   "images": [
    "sources/sheet-one.png"
   ],
@@ -20,7 +20,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-hero.png",
+  "out": "paintings/p-hero.webp",
   "images": [
    "sources/sheet-hero.png"
   ],
@@ -30,7 +30,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-meadow.png",
+  "out": "paintings/p-meadow.webp",
   "images": [
    "sources/place-meadow.png"
   ],
@@ -40,7 +40,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-two.png",
+  "out": "paintings/p-two.webp",
   "images": [
    "sources/sheet-two.png"
   ],
@@ -50,7 +50,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-bull.png",
+  "out": "paintings/p-bull.webp",
   "images": [
    "sources/sheet-bull.png"
   ],
@@ -60,7 +60,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-waiting.png",
+  "out": "paintings/p-waiting.webp",
   "images": [
    "sources/place-waiting.png"
   ],
@@ -70,7 +70,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-three.png",
+  "out": "paintings/p-three.webp",
   "images": [
    "sources/sheet-three.png"
   ],
@@ -80,7 +80,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-four.png",
+  "out": "paintings/p-four.webp",
   "images": [
    "sources/sheet-four.png"
   ],
@@ -90,7 +90,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-bench.png",
+  "out": "paintings/p-bench.webp",
   "images": [
    "sources/sheet-bench.png"
   ],
@@ -100,7 +100,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-end.png",
+  "out": "paintings/p-end.webp",
   "images": [
    "sources/place-end.png"
   ],
@@ -110,7 +110,7 @@
   "seed": 4
  },
  {
-  "out": "paintings/p-five.png",
+  "out": "paintings/p-five.webp",
   "images": [
    "sources/sheet-five.png"
   ],
