@@ -1,0 +1,112 @@
+[
+ {
+  "out": "paintings/p-court.png",
+  "images": [
+   "sources/place-court.png"
+  ],
+  "prompt": "Repaint this picture as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. An old wooden courtroom for trees: panelled walls, tall windows, a red canopy, a judge's bench with a carved leaf, a worn floor of squares. Keep the composition and every single thing exactly where it is, with the same size, shape and colour.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-one.png",
+  "images": [
+   "sources/sheet-one.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. Tall pieces are tree trunks with rough painted bark, and the oval in each is a smooth empty place without a face. Rounded green pieces are leafy crowns full of small painted leaves. Small pieces are twigs with leaves, branches and roots. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-hero.png",
+  "images": [
+   "sources/sheet-hero.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. They are the parts of a young gentleman of the 18th century: a blue wool coat with brass buttons and a rope for a belt, a leather bag, two heads in profile with brown hair tied back and no eyes, one with a red cap, white stockings, buckled shoes, ochre breeches, blue sleeves with hands. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-meadow.png",
+  "images": [
+   "sources/place-meadow.png"
+  ],
+  "prompt": "Repaint this picture as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. A green meadow inside a hollow world: the land curves upwards on both sides and meets far overhead as a patchwork of small fields, hedges, tiny trees and tiny farmhouses seen from above, pale with distance, round a bright open sky with a small sun in the middle. A small town and a road on the right, wild flowers in the grass. Keep the composition and every single thing exactly where it is, with the same size, shape and colour.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-two.png",
+  "images": [
+   "sources/sheet-two.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. Tall pieces are tree trunks with rough painted bark, and the oval in each is a smooth empty place without a face. Rounded green pieces are leafy crowns full of small painted leaves. Small pieces are twigs with leaves, branches and roots. One trunk wears a white sheepskin collar, one a red sash, one holds an open book. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-bull.png",
+  "images": [
+   "sources/sheet-bull.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. They are the parts of a brown bull: its head with horns and a ring, its body, legs and tail, with a painted hide of short hair. The others are a boat hook, an eagle lying on its back, a fruit cake, a wet page and a sealed letter. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-waiting.png",
+  "images": [
+   "sources/place-waiting.png"
+  ],
+  "prompt": "Repaint this picture as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. A shabby waiting room with leaf-patterned wallpaper, wooden panels, notices pinned to the wall, a stopped clock, a bench, a small table with a green cloth, a red door, a puddle on the floorboards, and an open doorway to a sunny meadow. Keep the composition and every single thing exactly where it is, with the same size, shape and colour.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-three.png",
+  "images": [
+   "sources/sheet-three.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. Tall pieces are tree trunks with rough painted bark, and the oval in each is a smooth empty place without a face. Rounded green pieces are leafy crowns full of small painted leaves. Small pieces are twigs with leaves, branches and roots. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-four.png",
+  "images": [
+   "sources/sheet-four.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. Tall pieces are tree trunks with rough painted bark, and the oval in each is a smooth empty place without a face. Rounded green pieces are leafy crowns full of small painted leaves. Small pieces are twigs with leaves, branches and roots. The large red piece is a woollen blanket with checks, and the fan of long leaves is a palm crown. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-bench.png",
+  "images": [
+   "sources/sheet-bench.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. They are ten small heads of trees with leafy crowns and simple friendly faces, and the parts of a pair of brass scales. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ },
+ {
+  "out": "paintings/p-end.png",
+  "images": [
+   "sources/place-end.png"
+  ],
+  "prompt": "Repaint this picture as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. A country road through green fields inside a hollow world: the land curves upwards on both sides and meets far overhead as a patchwork of small fields, tiny trees and tiny farmhouses, pale with distance, round a bright open sky with a small sun in the middle. A wooden signpost with three empty arms. Keep the composition and every single thing exactly where it is, with the same size, shape and colour.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
+ }
+]

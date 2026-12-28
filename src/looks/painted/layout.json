@@ -1,0 +1,205 @@
+{
+  "sheets": {
+    "one": {
+      "scale": 0.5499999999999996,
+      "parts": [
+        { "names": ["lady/trunk/plain"], "at": [16, 16], "size": [300, 524] },
+        { "names": ["lady/crown/plain"], "at": [197, 16], "size": [520, 524] },
+        { "names": ["bailiff/trunk/plain"], "at": [499, 16], "size": [300, 524] },
+        { "names": ["bailiff/crown/plain"], "at": [680, 16], "size": [520, 524] },
+        { "names": ["sloe/trunk/plain"], "at": [982, 16], "size": [300, 524] },
+        { "names": ["sloe/crown/plain"], "at": [16, 320], "size": [520, 524] },
+        { "names": ["lady/far-hand/plain"], "at": [318, 320], "size": [220, 220] },
+        { "names": ["lady/near-hand/plain"], "at": [455, 320], "size": [220, 220] },
+        { "names": ["bailiff/far-hand/plain"], "at": [592, 320], "size": [220, 220] },
+        { "names": ["bailiff/near-hand/plain"], "at": [729, 320], "size": [220, 220] },
+        { "names": ["sloe/far-hand/plain"], "at": [866, 320], "size": [220, 220] },
+        { "names": ["sloe/near-hand/plain"], "at": [1003, 320], "size": [220, 220] },
+        { "names": ["lady/far-arm/plain", "lady/near-arm/plain"], "at": [1140, 320], "size": [120, 200] },
+        {
+          "names": ["bailiff/far-arm/plain", "bailiff/near-arm/plain"],
+          "at": [1222, 320],
+          "size": [120, 200]
+        },
+        { "names": ["sloe/far-arm/plain", "sloe/near-arm/plain"], "at": [16, 624], "size": [120, 200] },
+        { "names": ["lady/far-root/plain"], "at": [98, 624], "size": [220, 120] },
+        { "names": ["lady/near-root/plain"], "at": [235, 624], "size": [220, 120] },
+        { "names": ["bailiff/far-root/plain"], "at": [372, 624], "size": [220, 120] },
+        { "names": ["bailiff/near-root/plain"], "at": [509, 624], "size": [220, 120] },
+        { "names": ["sloe/far-root/plain"], "at": [646, 624], "size": [220, 120] },
+        { "names": ["sloe/near-root/plain"], "at": [783, 624], "size": [220, 120] }
+      ]
+    },
+    "two": {
+      "scale": 0.5499999999999996,
+      "parts": [
+        { "names": ["sallow/trunk/plain"], "at": [16, 16], "size": [300, 524] },
+        { "names": ["sallow/crown/plain"], "at": [197, 16], "size": [520, 524] },
+        { "names": ["rowan/trunk/plain"], "at": [499, 16], "size": [300, 524] },
+        { "names": ["rowan/crown/plain"], "at": [680, 16], "size": [520, 524] },
+        { "names": ["elder/trunk/plain"], "at": [982, 16], "size": [300, 524] },
+        { "names": ["elder/crown/plain"], "at": [16, 320], "size": [520, 524] },
+        { "names": ["sallow/far-hand/plain"], "at": [318, 320], "size": [220, 220] },
+        { "names": ["sallow/near-hand/plain"], "at": [455, 320], "size": [220, 220] },
+        { "names": ["rowan/far-hand/plain"], "at": [592, 320], "size": [220, 220] },
+        { "names": ["rowan/near-hand/plain"], "at": [729, 320], "size": [220, 220] },
+        { "names": ["elder/far-hand/plain"], "at": [866, 320], "size": [220, 220] },
+        { "names": ["elder/near-hand/plain"], "at": [1003, 320], "size": [220, 220] },
+        { "names": ["sallow/far-arm/plain", "sallow/near-arm/plain"], "at": [1140, 320], "size": [120, 200] },
+        { "names": ["rowan/far-arm/plain", "rowan/near-arm/plain"], "at": [1222, 320], "size": [120, 200] },
+        { "names": ["elder/far-arm/plain", "elder/near-arm/plain"], "at": [16, 624], "size": [120, 200] },
+        { "names": ["sallow/far-root/plain"], "at": [98, 624], "size": [220, 120] },
+        { "names": ["sallow/near-root/plain"], "at": [235, 624], "size": [220, 120] },
+        { "names": ["rowan/far-root/plain"], "at": [372, 624], "size": [220, 120] },
+        { "names": ["rowan/near-root/plain"], "at": [509, 624], "size": [220, 120] },
+        { "names": ["elder/far-root/plain"], "at": [646, 624], "size": [220, 120] },
+        { "names": ["elder/near-root/plain"], "at": [783, 624], "size": [220, 120] }
+      ]
+    },
+    "three": {
+      "scale": 0.5499999999999996,
+      "parts": [
+        { "names": ["first/trunk/plain"], "at": [16, 16], "size": [300, 524] },
+        { "names": ["first/crown/plain"], "at": [197, 16], "size": [520, 524] },
+        { "names": ["second/trunk/plain"], "at": [499, 16], "size": [300, 524] },
+        { "names": ["second/crown/plain"], "at": [680, 16], "size": [520, 524] },
+        { "names": ["beech/trunk/plain"], "at": [982, 16], "size": [300, 524] },
+        { "names": ["beech/crown/plain"], "at": [16, 320], "size": [520, 524] },
+        { "names": ["first/far-hand/plain"], "at": [318, 320], "size": [220, 220] },
+        { "names": ["first/near-hand/plain"], "at": [455, 320], "size": [220, 220] },
+        { "names": ["second/far-hand/plain"], "at": [592, 320], "size": [220, 220] },
+        { "names": ["second/near-hand/plain"], "at": [729, 320], "size": [220, 220] },
+        { "names": ["beech/far-hand/plain"], "at": [866, 320], "size": [220, 220] },
+        { "names": ["beech/near-hand/plain"], "at": [1003, 320], "size": [220, 220] },
+        { "names": ["first/far-arm/plain", "first/near-arm/plain"], "at": [1140, 320], "size": [120, 200] },
+        { "names": ["second/far-arm/plain", "second/near-arm/plain"], "at": [1222, 320], "size": [120, 200] },
+        { "names": ["beech/far-arm/plain", "beech/near-arm/plain"], "at": [16, 624], "size": [120, 200] },
+        { "names": ["first/far-root/plain"], "at": [98, 624], "size": [220, 120] },
+        { "names": ["first/near-root/plain"], "at": [235, 624], "size": [220, 120] },
+        { "names": ["second/far-root/plain"], "at": [372, 624], "size": [220, 120] },
+        { "names": ["second/near-root/plain"], "at": [509, 624], "size": [220, 120] },
+        { "names": ["beech/far-root/plain"], "at": [646, 624], "size": [220, 120] },
+        { "names": ["beech/near-root/plain"], "at": [783, 624], "size": [220, 120] }
+      ]
+    },
+    "four": {
+      "scale": 0.5799999999999996,
+      "parts": [
+        { "names": ["judge/blanket/plain"], "at": [16, 16], "size": [600, 540] },
+        { "names": ["birch/trunk/plain"], "at": [380, 16], "size": [300, 524] },
+        { "names": ["birch/crown/plain"], "at": [570, 16], "size": [520, 524] },
+        { "names": ["clerk/trunk/plain"], "at": [888, 16], "size": [300, 524] },
+        { "names": ["clerk/crown/plain"], "at": [16, 345], "size": [520, 524] },
+        { "names": ["judge/trunk/plain"], "at": [334, 345], "size": [440, 472] },
+        { "names": ["judge/fronds/plain"], "at": [605, 345], "size": [600, 380] },
+        { "names": ["birch/far-hand/plain"], "at": [969, 345], "size": [220, 220] },
+        { "names": ["birch/near-hand/plain"], "at": [1112, 345], "size": [220, 220] },
+        { "names": ["birch/far-arm/plain", "birch/near-arm/plain"], "at": [1256, 345], "size": [120, 200] },
+        { "names": ["birch/far-root/plain"], "at": [16, 665], "size": [220, 120] },
+        { "names": ["birch/near-root/plain"], "at": [160, 665], "size": [220, 120] },
+        { "names": ["clerk/far-root/plain"], "at": [303, 665], "size": [220, 120] },
+        { "names": ["clerk/near-root/plain"], "at": [447, 665], "size": [220, 120] }
+      ]
+    },
+    "hero": {
+      "scale": 1.1,
+      "parts": [
+        { "names": ["hero/body/plain"], "at": [16, 16], "size": [264, 316] },
+        { "names": ["hero-post/body/plain"], "at": [322, 16], "size": [264, 316] },
+        { "names": ["hero-tied/body/plain"], "at": [629, 16], "size": [264, 316] },
+        { "names": ["hero/head/plain", "hero-tied/head/plain"], "at": [935, 16], "size": [260, 264] },
+        { "names": ["hero-post/head/plain"], "at": [16, 380], "size": [260, 264] },
+        {
+          "names": [
+            "hero/far-shin/plain",
+            "hero/near-shin/plain",
+            "hero-post/far-shin/plain",
+            "hero-post/near-shin/plain",
+            "hero-tied/far-shin/plain",
+            "hero-tied/near-shin/plain"
+          ],
+          "at": [318, 380],
+          "size": [184, 212]
+        },
+        {
+          "names": [
+            "hero/far-thigh/plain",
+            "hero/near-thigh/plain",
+            "hero-post/far-thigh/plain",
+            "hero-post/near-thigh/plain",
+            "hero-tied/far-thigh/plain",
+            "hero-tied/near-thigh/plain"
+          ],
+          "at": [536, 380],
+          "size": [120, 208]
+        },
+        {
+          "names": ["hero/far-hand/plain", "hero-post/far-hand/plain", "hero-tied/far-hand/plain"],
+          "at": [684, 380],
+          "size": [120, 192]
+        },
+        {
+          "names": ["hero/near-hand/plain", "hero-post/near-hand/plain", "hero-tied/near-hand/plain"],
+          "at": [832, 380],
+          "size": [120, 192]
+        },
+        {
+          "names": ["hero/far-arm/plain", "hero-post/far-arm/plain", "hero-tied/far-arm/plain"],
+          "at": [980, 380],
+          "size": [112, 176]
+        },
+        {
+          "names": ["hero/near-arm/plain", "hero-post/near-arm/plain", "hero-tied/near-arm/plain"],
+          "at": [1120, 380],
+          "size": [112, 176]
+        }
+      ]
+    },
+    "bull": {
+      "scale": 0.7599999999999998,
+      "parts": [
+        { "names": ["hook/all/plain"], "at": [16, 16], "size": [168, 512] },
+        { "names": ["bull/head/plain"], "at": [160, 16], "size": [460, 460] },
+        { "names": ["bull/body/plain"], "at": [525, 16], "size": [744, 440] },
+        { "names": ["bull/leg-2/plain", "bull/leg-4/plain"], "at": [1107, 16], "size": [128, 300] },
+        { "names": ["bull/tail/plain"], "at": [1220, 16], "size": [140, 300] },
+        { "names": ["bull/leg-1/plain", "bull/leg-3/plain"], "at": [16, 421], "size": [128, 300] },
+        { "names": ["eagle/all/plain"], "at": [129, 421], "size": [520, 300] },
+        { "names": ["cake/all/plain"], "at": [540, 421], "size": [248, 184] },
+        { "names": ["page/all/plain"], "at": [745, 421], "size": [180, 140] },
+        { "names": ["bull/jaw/plain"], "at": [898, 421], "size": [220, 124] },
+        { "names": ["letter/all/plain"], "at": [1081, 421], "size": [160, 120] }
+      ]
+    },
+    "bench": {
+      "scale": 0.8199999999999998,
+      "parts": [
+        { "names": ["scales/post/plain"], "at": [16, 16], "size": [220, 412] },
+        { "names": ["bench/head-0/plain"], "at": [212, 16], "size": [240, 340] },
+        { "names": ["bench/head-1/plain"], "at": [425, 16], "size": [240, 340] },
+        { "names": ["bench/head-2/plain"], "at": [638, 16], "size": [240, 340] },
+        { "names": ["bench/head-3/plain"], "at": [851, 16], "size": [240, 340] },
+        { "names": ["bench/head-4/plain"], "at": [1064, 16], "size": [240, 340] },
+        { "names": ["bench/head-5/plain"], "at": [16, 370], "size": [240, 340] },
+        { "names": ["bench/head-6/plain"], "at": [229, 370], "size": [240, 340] },
+        { "names": ["bench/head-7/plain"], "at": [442, 370], "size": [240, 340] },
+        { "names": ["bench/head-8/plain"], "at": [654, 370], "size": [240, 340] },
+        { "names": ["bench/head-9/plain"], "at": [867, 370], "size": [240, 340] },
+        { "names": ["scales/left/plain", "scales/right/plain"], "at": [1080, 370], "size": [220, 248] },
+        { "names": ["scales/beam/plain"], "at": [16, 665], "size": [472, 80] }
+      ]
+    }
+  },
+  "layers": {
+    "meadow-tuft-left": [0, 942, 319, 138],
+    "meadow-tuft-right": [1268, 942, 458, 138],
+    "court-assessors-rail": [276, 412, 460, 180],
+    "court-clerk-table": [1114, 499, 388, 172],
+    "court-dock": [304, 784, 272, 136],
+    "court-gallery": [1532, 344, 236, 260],
+    "court-judge-bench": [752, 328, 416, 278],
+    "waiting-table": [1442, 715, 290, 105],
+    "end-tuft-a": [18, 937, 450, 143],
+    "end-tuft-b": [1451, 934, 434, 146]
+  }
+}
