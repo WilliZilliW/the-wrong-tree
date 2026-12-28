@@ -25,7 +25,7 @@ The end result matters more than finishing quickly. Take no shortcuts, however m
 ## First milestone (not the whole game): the opening scene
 
 1. The hero flees an angry bull and climbs the nearest tree.
-2. The tree is the wife of a town dignitary. He is arrested.
+2. The tree is the wife of a town dignitary. He is arrested, charged with climbing a lady without an introduction. Never use the book's own charge.
 3. In court, a quick answer is taken as stupidity. The player collects ways to stall: a yawn, a long pause, a pointless note.
 4. He is released and, because of his fast legs, given a job as a messenger.
 
@@ -38,10 +38,28 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 
 ## Decisions
 
-- Tech: TypeScript + Phaser + Vite.
+- Tech: TypeScript + Phaser + Vite, with our own engine (see "The engine").
 - The hero is Nicholas Climb. The name nods to the book's hero without naming him. Running joke: he introduces himself with dignity ("Climb. Nicholas Climb.") and the trees hear a threat.
-- Developed in parallel with `a-hundred-years-of-night`. Both games use the same base.
-- Keep the shared base (hotspots, inventory, dialogue, saves, hints) in `src/engine/`, with no game-specific content in it.
+- Developed in parallel with `a-hundred-years-of-night`. Both games use the same engine, which is a repository of its own (see "The engine").
+- The repository is public. Commits are made as `WilliZilliW` with GitHub's hidden address, set in this repository's own git config, never with a work address or any other name, also not as a co-author in the message. The submodule `src/engine` has a git config of its own: check both in a new clone with `git config --local user.email`.
+
+## The engine
+
+The shared base (hotspots, inventory, dialogue, saves, hints) is the repository `adventure-engine`, here as the git submodule `src/engine`. It has its own README, CLAUDE.md, tests and versions. Read `src/engine/CLAUDE.md` before changing anything there. Nothing of this game goes into it: no story, no names, no texts, not even as an example.
+
+1. **The engine is always pushed before the game.** Otherwise the game points at a commit that nobody else can get. `git config push.recurseSubmodules check` makes git refuse the wrong order. Set it in every new clone.
+2. **The game is locked to a version.** The submodule stands on a commit with a version tag, never on whatever is newest. Now: `v0.1.0`.
+3. **An update is accepted only when the tests and the play-through succeed with it.** Until then the game stays on the version it has.
+4. **A new version must not break the other game.** Before a version is tagged, run the tests and the play-through of `a-hundred-years-of-night` with it too.
+
+Taking a new version into use:
+
+1. Read what it means for a game in `src/engine/CHANGELOG.md`.
+2. `git -C src/engine fetch --tags`, then `git -C src/engine checkout` with the tag of the version.
+3. Run the tests and the play-through. If something fails, go back with `git submodule update`.
+4. Commit `src/engine` by itself, with the version in the message. Then push.
+
+If `src/engine` is empty: `git submodule update --init`. Do not run `npm install` in `src/engine`: it uses the packages of the game.
 
 ## Art
 
@@ -86,9 +104,11 @@ What this means in practice:
 
 ## Design principles
 
+The rules for puzzles, structure, interface, texts, hints and access are in `src/engine/docs/game-design.md`. Read them before designing or building anything, and refer to them by number. On top of them, in this game:
+
 - A wrong solution always earns a joke, never just "that doesn't work".
 - Puzzle logic is odd but consistent: the clue is always visible before the solution.
-- No pixel hunting: hotspots are generous and highlight on hover.
+- No pixel hunting: hotspots are generous and their name shows beside the cursor on hover, without a frame. One key shows them all with frames.
 
 ## Rights
 
