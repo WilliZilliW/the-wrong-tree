@@ -3,7 +3,7 @@ import type { DrawnPuppet } from '../../src/engine/view/figures';
 import { arts } from '../../src/show/arts';
 
 /**
- * Everybody on one page, for looking at a style: `?look=engraved`, `?moods=hero`, `?move=hero.walk`, `?place=court`.
+ * Everybody on one page, for looking at a style: `?look=engraved`, `?who=cake,cake-2`, `?moods=hero`, `?move=hero.walk`, `?place=court`.
  * Open it with `npm run dev` at /tests/sheet/. It is not part of the game.
  */
 const asked = new URLSearchParams(location.search);
@@ -16,6 +16,7 @@ const rest = (puppet: DrawnPuppet): Pose => (puppet.moves.rest ? poseAt(puppet.m
 
 const moods = asked.get('moods');
 const move = asked.get('move');
+const who = asked.get('who')?.split(',');
 if (moods) {
   const puppet = everybody[moods] as DrawnPuppet;
   for (const [name, pose] of Object.entries(puppet.moods ?? {}))
@@ -34,7 +35,8 @@ if (moods) {
       });
   }
 } else
-  for (const [name, puppet] of Object.entries(everybody)) cells.push({ name, puppet, pose: rest(puppet) });
+  for (const [name, puppet] of Object.entries(everybody))
+    if (!who || who.includes(name)) cells.push({ name, puppet, pose: rest(puppet) });
 
 function draw(ctx: CanvasRenderingContext2D, puppet: DrawnPuppet, pose: Pose): void {
   for (const laid of layOut(puppet, pose)) {

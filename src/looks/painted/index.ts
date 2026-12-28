@@ -7,6 +7,7 @@ import { type Ctx, washBrush } from '../brush';
 import { loadImage } from '../engraved';
 import { people } from '../shapes/people';
 import { court, end, meadow, type Place, waiting } from '../shapes/places';
+import { showInside, takeBites } from '../shapes/things';
 import list from './layout.json';
 
 const FOLDER = `${import.meta.env.BASE_URL}art/painted/`;
@@ -51,6 +52,37 @@ function grained(drawing: Drawing<HTMLCanvasElement>, grain: HTMLCanvasElement):
   return { ...drawing, source: canvas };
 }
 
+function bitten(
+  whole: Drawing<HTMLCanvasElement>,
+  bites: number,
+  grain: HTMLCanvasElement,
+): Drawing<HTMLCanvasElement> {
+  const sheet = (paint: (ctx: Ctx) => void): Drawing<HTMLCanvasElement> => {
+    const canvas = document.createElement('canvas');
+    canvas.width = whole.source.width;
+    canvas.height = whole.source.height;
+    const ctx = canvas.getContext('2d') as Ctx;
+    ctx.save();
+    ctx.scale(whole.density ?? 1, whole.density ?? 1);
+    paint(ctx);
+    ctx.restore();
+    return { ...whole, source: canvas };
+  };
+  const inside = grained(
+    sheet((ctx) => showInside(ctx, washBrush, bites)),
+    grain,
+  );
+  const cake = sheet(() => {});
+  const ctx = cake.source.getContext('2d') as Ctx;
+  ctx.drawImage(whole.source, 0, 0);
+  ctx.save();
+  ctx.scale(whole.density ?? 1, whole.density ?? 1);
+  takeBites(ctx, bites);
+  ctx.restore();
+  ctx.drawImage(inside.source, 0, 0);
+  return cake;
+}
+
 /** The drawn figures, with every part that has been painted exchanged for its painting. Faces stay drawn. */
 function dressed(sheets: Record<string, HTMLImageElement>): Record<string, DrawnPuppet> {
   const everybody = people(washBrush);
@@ -81,6 +113,13 @@ function dressed(sheets: Record<string, HTMLImageElement>): Record<string, Drawn
         };
       }
     }
+  // The bites are taken out of the painted cake, so that it is still the same one.
+  for (const bites of [2, 3]) {
+    const whole = everybody.cake?.parts[0]?.drawings.plain as Drawing<HTMLCanvasElement>;
+    const plain = bitten(whole, bites, grain);
+    const part = everybody[`cake-${bites}`]?.parts[0];
+    if (part) part.drawings.plain = plain;
+  }
   return everybody;
 }
 

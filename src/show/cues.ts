@@ -166,8 +166,12 @@ export const cues: Record<string, Cue<TreeFlags>> = {
     await stage.glide('cake', { x: at.x - 10, y: at.y - 250 }, { ms: 260 });
     figures.mood('hero', 'startled');
     figures.play('hero', 'pull');
+    // It bounces off him and into his hand, where one can see what is left of it.
+    await stage.glide('cake', hand(stage), { ms: 320, rise: 60 });
+    figures.play('hero', 'give');
+    await stage.wait(900);
     hide(stage, 'cake');
-    await stage.wait(700);
+    figures.play('hero', 'rest');
   },
   'bull-nearer': bullTo(BULL[2]),
   'bull-nearest': bullTo(BULL[3]),

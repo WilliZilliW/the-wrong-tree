@@ -2,6 +2,7 @@ import type { Floor } from '../engine/core/walk';
 import type { Cast } from '../engine/view/figures';
 import {
   BAILIFF,
+  bites,
   CLERK,
   ELDER,
   FIRST,
@@ -65,6 +66,9 @@ export function floor(state: State): Floor | undefined {
   return undefined;
 }
 
+/** With the bites that have been taken by now. */
+const cakeNow = (state: State): string => ['cake', 'cake-2', 'cake-3'][bites(state) - 1] as string;
+
 export function cast(state: State): Cast[] {
   const { view } = state;
   if (view === 'meadow') return meadow(state);
@@ -120,7 +124,7 @@ function meadow(state: State): Cast[] {
       ...(flags.hook === 'eagle' ? { x: 912, y: 826, foot: 871 } : { ...AWAY, foot: 890 }),
       scale: 0.76,
     },
-    { id: 'cake', ...(flags.cake === 'grass' ? CAKE : AWAY), scale: 1, foot: 965 },
+    { id: 'cake', puppet: cakeNow(state), ...(flags.cake === 'grass' ? CAKE : AWAY), scale: 1, foot: 965 },
     // They come running when somebody is in trouble. Running takes them a while.
     {
       id: 'bailiff',
@@ -188,7 +192,8 @@ function court({ flags }: State): Cast[] {
   ];
 }
 
-function waiting({ flags }: State): Cast[] {
+function waiting(state: State): Cast[] {
+  const { flags } = state;
   return [
     { id: 'hero', x: 1770, y: 860, faces: 'left' },
     { id: 'beech', name: 'Mr Beech', x: 96, y: 800, scale: 0.86, move: 'bowing' },
@@ -204,7 +209,13 @@ function waiting({ flags }: State): Cast[] {
     { id: 'sallow', name: SALLOW, x: 1138, y: 852, scale: 1.08, mood: 'weeping' },
     { id: 'rowan', name: ROWAN, x: 1376, y: 806, scale: 1.02, ...(flags.bowed && { move: 'bowed' }) },
     { id: 'hook', puppet: 'hook-lying', x: 1525, y: 738, scale: 1, foot: 813 },
-    { id: 'cake', ...(flags.cake === 'exhibit' ? { x: 1650, y: 738 } : AWAY), scale: 0.9, foot: 813 },
+    {
+      id: 'cake',
+      puppet: cakeNow(state),
+      ...(flags.cake === 'exhibit' ? { x: 1650, y: 738 } : AWAY),
+      scale: 0.9,
+      foot: 813,
+    },
     { id: 'page', ...AWAY, scale: 1, foot: 900 },
   ];
 }

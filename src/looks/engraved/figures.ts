@@ -743,6 +743,8 @@ export function engravedPeople(prints: Prints): Record<string, DrawnPuppet> {
     bench: bench(),
     bull: bull(),
     cake: simple(things.cake(b)),
+    'cake-2': simple(things.cake(b, 2)),
+    'cake-3': simple(things.cake(b, 3)),
     eagle: {
       tall: 150,
       moves: spins,

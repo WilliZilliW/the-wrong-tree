@@ -132,6 +132,52 @@ const checks = {
       assert.deepEqual(await game.state(), before);
     },
   },
+  'what is done to his things is seen in the pocket': {
+    async run(game) {
+      const picture = (id) =>
+        game.run(`document.querySelector('.item[data-id="${id}"] > img:not(.laid)')?.getAttribute('src') ?? ''`);
+      const label = (id) => game.run(`document.querySelector('.item[data-id="${id}"]').getAttribute('aria-label')`);
+      const laid = () => game.run(`document.querySelector('.item .laid')?.parentElement.dataset.id ?? ''`);
+      const puppet = () => game.run(`running.show.cast(running.state).find((c) => c.id === 'cake').puppet`);
+      const combine = async (item, on) => {
+        await game.tap(`.item[data-id="${item}"]`);
+        await game.tap(`.item[data-id="${on}"]`);
+        await game.until('running.busy || document.querySelector(".line")');
+      };
+      await game.spot('cake', 'hook');
+      const [cake, rope] = [await picture('cake'), await picture('rope')];
+
+      // The rope holds on to something until it is let go of again.
+      await combine('rope', 'cake');
+      await game.settle();
+      assert.deepEqual([await label('cake'), await laid()], ['roped cake', '']);
+      assert.ok((await picture('cake')) !== cake && (await picture('rope')) !== rope);
+      await game.sleep(1000);
+      await game.shot(`${folder}/check-pocket-roped.png`);
+      await combine('cake', 'rope');
+      await game.settle();
+      assert.deepEqual([await picture('cake'), await picture('rope')], [cake, rope]);
+
+      // Two other things lie on each other for as long as that is what is talked about.
+      await combine('diploma', 'cake');
+      await game.settle();
+      assert.equal(await laid(), 'cake');
+      await game.sleep(600);
+      await game.shot(`${folder}/check-pocket-together.png`);
+
+      // The bull has the cake in his mouth, and then he has bitten it.
+      assert.equal(await puppet(), 'cake');
+      await game.tap('.item[data-id="cake"]');
+      await game.tap('.hotspots [data-id="bull"]');
+      await game.until('!document.querySelector(\'.item[data-id="cake"]\')');
+      await game.settle();
+      const bitten = await picture('cake');
+      assert.ok(bitten && bitten !== cake);
+      assert.equal(await puppet(), 'cake-2');
+      await game.sleep(1000);
+      await game.shot(`${folder}/check-pocket-bitten.png`);
+    },
+  },
   'nobody walks about in a still picture': {
     settings: { stillCamera: true },
     async run(game) {

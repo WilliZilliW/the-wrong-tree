@@ -5,12 +5,12 @@ import { items, papers } from './items';
 import { arrest, meadow, opening } from './meadow';
 import { combineAnything, useAnything } from './replies';
 import { road } from './road';
-import { START, type TreeFlags } from './state';
+import { START, type State, type TreeFlags } from './state';
 import { constable, elder, sallow, waiting } from './waiting';
 
 export const game: GameDef<TreeFlags> = {
   id: 'the-wrong-tree',
-  version: 1,
+  version: 2,
   start: () => ({ view: 'meadow', variant: 'day', flags: { ...START }, items: ['diploma', 'rope'] }),
   opening,
   hotspots: [...meadow, ...court, ...waiting, ...road],
@@ -18,6 +18,11 @@ export const game: GameDef<TreeFlags> = {
   talks: { arrest, elder, constable, sallow, ...papers, ...questions },
   hints,
   marksTried: true,
+  // Before version 2 nothing could be tied to the rope.
+  migrate: (state, from) => {
+    const old = state as State | undefined;
+    return from === 1 && old?.flags ? { ...old, flags: { ...old.flags, knot: 'none' } } : undefined;
+  },
   useAnything: (turn, item, spot) => useAnything(turn, item, spot.id),
   combineAnything,
   after: (turn, action) => {

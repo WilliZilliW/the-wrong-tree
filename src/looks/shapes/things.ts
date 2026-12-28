@@ -13,6 +13,7 @@ import {
   treeMoods,
 } from '../../show/rigs';
 import { type Brush, box, type Ctx, oval, part, path } from '../brush';
+import { BITES, CAKE, COLOURS } from './cake';
 import { faceParts, leafAt, type TreeLook } from './trees';
 
 type Source = HTMLCanvasElement | HTMLImageElement;
@@ -170,28 +171,32 @@ export function bull(b: Brush, hide: string, dark: string, horn: string): DrawnP
   };
 }
 
-export function cake(b: Brush): DrawnPuppet {
+/** Takes the bites out of a cake that has been drawn, or painted. The first one is his own and is there already. */
+export function takeBites(ctx: Ctx, bites: number): void {
+  ctx.save();
+  ctx.globalCompositeOperation = 'destination-out';
+  ctx.fillStyle = '#000';
+  for (const { gone } of BITES.slice(0, bites - 1)) ctx.fill(path(gone));
+  ctx.restore();
+}
+
+/** What is seen where somebody has bitten. */
+export function showInside(ctx: Ctx, b: Brush, bites: number): void {
+  for (const { inside, crumbs } of BITES.slice(0, bites - 1)) {
+    for (const { d, colour } of inside) b.shape(ctx, path(d), colour, { line: 4, shade: 5 });
+    for (const [x, y] of crumbs) b.shape(ctx, oval(x, y, 3.4, 2.8), COLOURS.raisin, { line: 0, shade: 0 });
+  }
+}
+
+export function cake(b: Brush, bites = 1): DrawnPuppet {
   return one(
     part(124, 92, [62, 84], (ctx) => {
-      b.shape(ctx, path('M10 40 C10 24 112 24 114 40 L112 72 C100 86 24 86 12 72Z'), '#a98f72', { shade: 9 });
-      b.shape(
-        ctx,
-        path(
-          'M10 40 C8 18 38 12 62 12 C74 12 78 16 80 22 C84 28 92 26 96 32 C104 34 112 34 114 40 C106 54 18 54 10 40Z',
-        ),
-        '#c9b08e',
-        { shade: 6 },
-      );
-      for (const [x, y] of [
-        [34, 28],
-        [54, 36],
-        [66, 24],
-        [30, 62],
-        [56, 70],
-        [86, 62],
-        [100, 56],
-      ] as const)
-        b.shape(ctx, oval(x, y, 5, 4), '#5b3a34', { line: 0, shade: 0 });
+      b.shape(ctx, path(CAKE.side), COLOURS.side, { shade: 9 });
+      b.shape(ctx, path(CAKE.top), COLOURS.top, { shade: 6 });
+      for (const [x, y] of CAKE.raisins)
+        b.shape(ctx, oval(x, y, 5, 4), COLOURS.raisin, { line: 0, shade: 0 });
+      takeBites(ctx, bites);
+      showInside(ctx, b, bites);
     }),
     80,
   );

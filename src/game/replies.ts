@@ -4,7 +4,10 @@ import {
   CLERK,
   ELDER,
   FIRST,
+  isRoped,
   JUDGE,
+  KNOTS,
+  type Knot,
   LADY,
   ROWAN,
   SALLOW,
@@ -86,7 +89,10 @@ const meadow: Record<string, Answers> = {
     rope: 'I tie the rope to the boat-hook, and then I untie it again. The eagle has been through enough.',
     diploma: 'I show the eagle proof of my education. It comes a little late for both of us.',
     blank: 'One ought to have let the eagle leave a note. It would have been short.',
-    cake: 'I hang the cake on the pole. It looks like the sign of a very bad inn.',
+    cake: [
+      'I hang the cake on the pole. It looks like the sign of a very bad inn.',
+      'I take it down before somebody asks for a room.',
+    ],
   },
   eagle: {
     rope: 'I could tie it up. It does not seem to be planning anything.',
@@ -330,7 +336,10 @@ const waiting: Record<string, Answers> = {
         : by(ELDER, 'Two years, and then it was *over*? You poor boy.', 'bored'),
     blank: (state) =>
       asleep(state)
-        ? 'I lay it on his knee as volume five. He turns the page in his sleep.'
+        ? [
+            'I lay it on his knee as volume five. He turns the page in his sleep.',
+            'I borrow it back while he is between chapters.',
+          ]
         : [
             by(ELDER, 'Ah. A new volume.', 'thrilled'),
             'He reads it to the end, and asks whether there is a sequel.',
@@ -467,12 +476,20 @@ const PLACES: Record<string, Record<string, Answers>> = { meadow, court, waiting
 
 /** Two things that he carries, in the order of the alphabet. */
 const TOGETHER: Answers = {
-  'blank+cake': 'I wrap the cake in my diploma. Now it has a degree.',
+  'blank+cake': [
+    'I wrap the cake in my diploma. Now it has a degree.',
+    'I unwrap it again. It had begun to expect a position.',
+  ],
   'cake+diploma':
     'The Latin would come off on the cake. It would be the first part of it that one could digest.',
-  'blank+hook': 'I put the white page on the hook and wave it. I have surrendered, and nobody even asked.',
-  'diploma+hook':
+  'blank+hook': [
+    'I put the white page on the hook and wave it. I have surrendered, and nobody even asked.',
+    'I take it down again. Once a day is enough.',
+  ],
+  'diploma+hook': [
     'My diploma hangs well from the hook. In Copenhagen they also preferred to keep it at a distance.',
+    'I take it down. The hook had begun to look overqualified.',
+  ],
   'blank+rope': 'Rolled up and tied with a rope, it looks important. One could charge for it.',
   'diploma+rope': 'They said that learning would set me free. I tie it to the rope and feel no difference.',
   'blank+yawn': 'I hold the page in front of the yawn. It bulges.',
@@ -487,8 +504,10 @@ const TOGETHER: Answers = {
     view === 'meadow'
       ? 'A hook on a rope! But the tree is an arm too tall, not a mile. The hook will do by itself.'
       : 'I tie the hook to the rope and have a rope with a hook on it. It was more fun with a bull at the other end.',
-  'hook+satchel':
+  'hook+satchel': [
     'The satchel hangs nicely from the hook. I look like somebody running away from home. It is about right.',
+    'I sling it over my shoulder again. Nobody came after me.',
+  ],
   'letter+rope': 'Tied up with a rope it would be a parcel. Parcels take until the Thursday *after*.',
   'note+rope': 'The rope holds the page. I can hear it thinking about it.',
   'note+yawn':
@@ -497,6 +516,18 @@ const TOGETHER: Answers = {
   'rope+yawn':
     'I could tie my jaws shut. The yawn would find another way out, and I would rather not know which.',
 };
+
+/** What the rope held until now. */
+const UNTIED: Record<Exclude<Knot, 'none'>, string> = {
+  cake: 'I weigh anchor. It is about four pounds.',
+  hook: 'I untie the hook. That makes two things again. One feels richer at once.',
+  page: 'I let go of my learning. It stays exactly where it is.',
+  satchel: 'I untie the satchel. From now on the post and I are together of our own free will.',
+};
+
+/** In the meadow the hook has better things to do. */
+const holds = (state: State, item: string): Knot =>
+  item === 'hook' && state.view === 'meadow' ? 'none' : (KNOTS[item] ?? 'none');
 
 const inPlace = ({ view, flags }: State): Record<string, Answers> | undefined =>
   view === 'court' && flags.act !== 'trial' ? acquitted : PLACES[view];
@@ -523,6 +554,16 @@ export const useAnything = (turn: T, item: string, hotspot: string): void => {
   else say(turn, answer);
 };
 export const combineAnything = (turn: T, item: string, on: string): void => {
+  const other = item === 'rope' ? on : on === 'rope' ? item : undefined;
+  const knot = other === undefined ? 'none' : holds(turn.state, other);
+  if (other !== undefined && knot !== 'none') {
+    if (isRoped(turn.state, other)) {
+      turn.set({ knot: 'none' });
+      turn.say(UNTIED[knot]);
+      return;
+    }
+    turn.set({ knot });
+  }
   const answer = answerForBoth(item, on);
   if (answer === undefined) turn.vary('lost', LOST);
   else say(turn, answer);

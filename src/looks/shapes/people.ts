@@ -303,6 +303,8 @@ export function people(b: Brush): Record<string, DrawnPuppet> {
     ]),
     bull: things.bull(b, '#a0583a', '#7a3e28', '#efe3c4'),
     cake: things.cake(b),
+    'cake-2': things.cake(b, 2),
+    'cake-3': things.cake(b, 3),
     eagle: things.eagle(b),
     hook: things.boatHook(b, 'standing'),
     'hook-lying': things.boatHook(b, 'lying'),

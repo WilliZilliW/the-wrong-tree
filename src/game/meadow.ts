@@ -1,6 +1,6 @@
 import type { Line } from '../engine/core/types';
 import { charge } from './court';
-import { BAILIFF, LADY, ROWAN, type Spot, type T, type Talk, tied } from './state';
+import { BAILIFF, LADY, letGo, ROWAN, type Spot, type T, type Talk, tied } from './state';
 
 /** He sets off, and the rope brings him back. */
 function tug(turn: T, ...lines: (string | Line)[][]): void {
@@ -34,8 +34,8 @@ export const opening = (turn: T): void => {
 /** The climb, and the end of the meadow. */
 function climb(turn: T): void {
   turn.cue('climb');
-  turn.drop('hook');
-  turn.drop('cake');
+  letGo(turn, 'hook');
+  letGo(turn, 'cake');
   turn.say({ text: 'Up! A graduate always finds a way out of a—', mood: 'smug' });
   turn.cue('tree-wakes');
   turn.tell('The tree opens her eyes.');
@@ -152,6 +152,7 @@ export const meadow: Spot[] = [
       cake: (turn) => {
         if (turn.state.flags.insulted)
           return turn.say('He has had the cake. That is the whole trouble between us.');
+        letGo(turn, 'cake');
         turn.cue('bull-eats');
         turn.say(
           'He takes a bite. His jaws close, and stay closed. I know the feeling.',
@@ -159,6 +160,7 @@ export const meadow: Spot[] = [
         );
         turn.set({ insulted: true });
         turn.cue('cake-returned');
+        turn.give('cake');
         turn.say({
           text: 'And he gives it back. I have never been given anything back so firmly.',
           mood: 'offended',
