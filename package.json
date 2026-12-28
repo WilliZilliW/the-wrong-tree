@@ -1,0 +1,27 @@
+{
+  "name": "the-wrong-tree",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run check && vite build",
+    "preview": "vite preview",
+    "check": "tsc --noEmit && biome check . && npm test",
+    "test": "vitest run --dir tests && npm run test:engine",
+    "test:engine": "vitest run --root src/engine --dir src/engine/tests",
+    "format": "biome check --write .",
+    "playtest": "node tools/playthrough.mjs & play=$!; node tools/checks.mjs; checks=$?; wait $play && exit $checks",
+    "publish-pages": "node tools/publish.mjs"
+  },
+  "dependencies": {
+    "phaser": "^4.3.0"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}

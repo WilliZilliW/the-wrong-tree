@@ -1,0 +1,121 @@
+import type { ItemDef } from '../engine/core/types';
+import { type Talk, type TreeFlags, tied } from './state';
+
+export const items: Record<string, ItemDef<TreeFlags>> = {
+  diploma: {
+    name: 'diploma',
+    look: (turn) => turn.talk('diploma'),
+  },
+  blank: {
+    name: 'diploma, blank side up',
+    look: (turn) => turn.talk('blank'),
+  },
+  rope: {
+    name: 'rope',
+    look: (turn) =>
+      tied(turn.state)
+        ? turn.vary('rope-tied', [
+            'One end is tied round me. The other end is under a bull.',
+            'Four men of Bergen tied the knot, and they were paid by the knot.',
+          ])
+        : turn.vary('rope-free', [
+            'It is still tied round me. They take it for a tail, and I have stopped correcting them.',
+            'It was to bring me home. It has come along instead.',
+          ]),
+  },
+  cake: {
+    name: 'cake',
+    look: (turn) =>
+      turn.vary('cake', [
+        'Dense, grey and home-made. I took one bite at the edge of the hole, and could not open my mouth until my lantern went out.',
+        'It has fallen through the Earth without losing a crumb.',
+      ]),
+  },
+  hook: {
+    name: 'boat-hook',
+    look: (turn) =>
+      turn.vary('hook', [
+        'A long pole with a hook at the end, for pulling things nearer that would rather not come.',
+        'It was meant for boats. I have not met one yet, but the day is young.',
+      ]),
+  },
+  yawn: {
+    name: 'yawn',
+    look: (turn) =>
+      turn.vary('yawn', [
+        { text: 'A large one, hardly used. My teeth are only just closed on it.', mood: 'sleepy' },
+        { text: 'It belongs in front of an audience. A dignified one.', mood: 'sleepy' },
+      ]),
+  },
+  note: {
+    name: 'weighty note',
+    look: (turn) =>
+      turn.say('It says nothing at all, and it needs both hands. I have never written anything better.'),
+  },
+  letter: {
+    name: 'letter of introduction',
+    look: (turn) =>
+      turn.say('“To Lady Holm. This is Mr Climb.” It is due on Thursday. The address is ten steps away.'),
+  },
+  satchel: {
+    name: 'satchel',
+    look: (turn) =>
+      turn.vary('satchel', [
+        'Eleven letters, all of them the same. The top one is for a country that I have not insulted yet.',
+        'It is stamped “Without haste”. Somebody has crossed that out.',
+      ]),
+  },
+};
+
+/** Two sides of a page. */
+export const papers: Record<string, Talk> = {
+  diploma: {
+    start: 'front',
+    nodes: {
+      front: {
+        lines: [{ text: 'My diploma from Copenhagen. One side is Latin.' }],
+        options: [
+          {
+            text: '[Read it.]',
+            run: (turn) =>
+              turn.say({
+                text: '“*Nicolaus*, swift of mind and swifter of tongue.” I have always been proud of that line.',
+                mood: 'proud',
+              }),
+            next: 'again',
+          },
+          {
+            text: '[Turn it over.]',
+            run: (turn) => {
+              turn.drop('diploma');
+              turn.give('blank');
+              turn.say('The other side is blank. It is the side I had most to do with.');
+            },
+          },
+          { text: '[Put it away.]', run: (turn) => turn.say('Next to my heart. It is stiff there now.') },
+        ],
+      },
+    },
+  },
+  blank: {
+    start: 'back',
+    nodes: {
+      back: {
+        lines: [{ text: 'The back of my diploma. Not a word on it.' }],
+        options: [
+          {
+            text: '[Turn it over.]',
+            run: (turn) => {
+              turn.drop('blank');
+              turn.give('diploma');
+              turn.say('Latin again. One feels the draught of learning.');
+            },
+          },
+          { text: '[Keep it like this.]', run: (turn) => turn.say('It gives nothing away.') },
+        ],
+      },
+    },
+  },
+};
+const front = papers.diploma?.nodes.front;
+if (papers.diploma && front) papers.diploma.nodes.again = { lines: [], options: front.options };

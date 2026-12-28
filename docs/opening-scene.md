@@ -1,6 +1,6 @@
 # The opening scene: plan
 
-**Status: approved by Vili on 28 December 2026.** Change the plan here first, then the code.
+**Status: approved by Vili on 28 December 2026.** Change the plan here first, then the code. What came out differently is under [As built](#as-built).
 
 Line numbers (l. 568) refer to `docs/source/holberg-klim-1845-en.txt`, and those with fi (fi l. 770) to `docs/source/holberg-klim-1884-fi.txt`. **[ours]** marks what the book does not have. Rule numbers (P1, S2) refer to `src/engine/docs/game-design.md`. Sample lines show the tone and are not final.
 
@@ -245,3 +245,16 @@ Rules for the change:
 | The bull | Remembers the cake |
 | The rope | Still round his waist. The trees think it is a tail |
 | The constable | Is he still bowing? |
+
+## As built
+
+Where the scene differs from the plan above, and why.
+
+- **Old Elder** is a story in three steps, not one line. Every time the player chooses what he tells next, and only the biggest event each time (the fall, the comet, the eagle) bores him all the way to a yawn. Anything uneventful delights him, and the story starts again.
+- **The bow** has three depths. A nod and a bow earn a deeper one in return. Only a bow all the way to the floor makes the constable stay there.
+- **The note** can also be made with the puddle: a wet page is a wet page. It is the same solution by another way (S2).
+- **"One moment, please."** is a fifth answer in court. It leaves the conversation, so that the player can use something without having to answer first.
+- **The ends of the scene** are two more views: the meadow with the bull who has not forgotten (`road`), and the road out of town with a signpost and Constable Rowan (`end`). The picture of the road is new, so there are four pictures and not three.
+- **The sun** hangs in the middle of the land overhead and has a face in the engraved look.
+- **The engine** went to v0.3.0: a face made of a whole print needs lids and lips of its own for every expression.
+- **The storybook look** is painted after all: a free model runs on our own computer and paints over our drawings. See `CREDITS.md` and `art/painted/paint.py`.

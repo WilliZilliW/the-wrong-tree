@@ -1,0 +1,50 @@
+html:root {
+  --font-text: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
+  --font-hand: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
+  --font-margin: "Palatino Linotype", Palatino, "Book Antiqua", "URW Palladio L", Georgia, serif;
+  --glow: #f4c95d;
+  --veil: rgb(34 22 20 / 84%);
+  --paper: #efe2c2;
+  --paper-ink: #2c1d17;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #1b1210;
+  color: #e6dcc8;
+  overflow: hidden;
+}
+
+#app {
+  position: fixed;
+  inset: 0;
+}
+
+/* The sky is bright, so what happens needs more behind it than the soft shadow of the engine: a slip of paper, as if
+   it had been printed for the occasion. */
+.captions .line.apart {
+  padding: 0.35em 1.3em 0.45em;
+  color: #2c1d17;
+  text-shadow: none;
+}
+
+.captions .line.apart::before {
+  inset: 0;
+  background: #f4e9cc;
+  border: 1px solid #2c1d17;
+  outline: calc(5 * var(--u)) solid #f4e9cc;
+  box-shadow: 0 calc(4 * var(--u)) calc(16 * var(--u)) rgb(30 18 12 / 55%);
+  filter: none;
+}
+
+/* Four things in the pocket have to fit beside the text. */
+.inventory {
+  gap: calc(8 * var(--u));
+}
+
+.item {
+  width: max(44px, calc(98 * var(--u)));
+  height: max(44px, calc(98 * var(--u)));
+}

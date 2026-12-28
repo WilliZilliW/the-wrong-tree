@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.log
+.vite/
+__pycache__/
+screenshots/
+
+# The scans and paintings that the art is cut from. The scripts in art/ fetch or make them again.
+art/engraved/sources/
+art/painted/sources/
+art/painted/paintings/
