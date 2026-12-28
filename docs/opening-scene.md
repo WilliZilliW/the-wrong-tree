@@ -256,7 +256,7 @@ Where the scene differs from the plan above, and why.
 - **"One moment, please."** is a fifth answer in court. It leaves the conversation, so that the player can use something without having to answer first.
 - **The ends of the scene** are two more views: the meadow with the bull who has not forgotten (`road`), and the road out of town with a signpost and Constable Rowan (`end`). The picture of the road is new, so there are four pictures and not three.
 - **The sun** hangs in the middle of the land overhead and has a face in the engraved look.
-- **The engine** went to v0.3.0: a face made of a whole print needs lids and lips of its own for every expression.
+- **The engine** went to v0.3.1: a face made of a whole print needs lids and lips of its own for every expression (v0.3.0), and hurried clicks give no answer that has not been seen (v0.3.1).
 - **The storybook look** is painted after all: a free model runs on our own computer and paints over our drawings. See `CREDITS.md` and `art/painted/paint.py`.
 - **Many answers** (four or more) stand in two columns, so that they do not cover the faces of those who are talking.
 - **The looks** were compared in [style-test.md](style-test.md).

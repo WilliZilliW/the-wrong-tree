@@ -4,6 +4,16 @@ The same scene in three looks. In the game the button in the upper right corner,
 
 **The choice is Vili's and has not been made.** This page says what was learned while making them. To look at the figures one by one, run `npm run dev` and open `/tests/sheet/?look=engraved`, `?look=painted` or `?look=drawn`, with `&moods=hero` for the faces and `&move=hero.climb` for a movement.
 
+## The same moments side by side
+
+Engraved, painted and drawn, from top to bottom.
+
+- [The meadow](style-test/meadow.webp)
+- [Caught in the tree](style-test/caught.webp)
+- [The court](style-test/court.webp)
+- [The waiting room](style-test/waiting.webp)
+- [The faces of Nicholas Climb and Lady Holm](style-test/faces.webp)
+
 ## How each one is made
 
 | | Engraved | Painted | Drawn |

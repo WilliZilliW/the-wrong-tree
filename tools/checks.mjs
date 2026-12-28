@@ -37,6 +37,8 @@ async function enter(game, ...names) {
   for (const name of names) {
     game.heard.push(`> ${name}`);
     await reach(game, name);
+    // Answers that have just come do not listen yet.
+    await game.sleep(400);
     await game.press('Enter');
     for (let i = 0; ; i++) {
       await game.sleep(150);
