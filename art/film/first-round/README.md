@@ -22,7 +22,7 @@ Eleven pictures for the drawn look of the opening scene, to be painted on a comp
 5. Two arms, two hands with five fingers, two eyes that look the same way. The face can be read from afar: it will be about 100 pixels high in the game.
 6. A rich hand-painted gouache picture as in a drawn film of the 1990s: weight, light and shadow, texture. Not a clip-art, not a photograph, not shiny plastic.
 7. The trees are living trees with a face in the bark, dignified and funny. They are not people in tree costumes.
-8. The background is one flat even light colour without shadows, also under the feet, because it is cut away.
+8. The background is one even light colour, because it is cut away. Another colour than in the drawing, faint stains and a grey shadow under the feet are no reason to throw a picture away: the tool that cuts it out takes care of them. What does harm is a background in the same colour as something at the edge of a figure, such as the white stockings, the pearls or the silver bark, and a shadow that hides the feet.
 
 Make at least eight of each with different seeds. Put them on one page, look at them large, and throw away what fails any point above. If none is left, change the words or the strength, and try again. If the drawing itself is the fault, say so: it is made by code and can be changed.
 
