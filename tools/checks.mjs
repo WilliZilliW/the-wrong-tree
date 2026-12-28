@@ -132,47 +132,34 @@ const checks = {
       assert.deepEqual(await game.state(), before);
     },
   },
-  'what is done to his things is seen in the pocket': {
+  'things in the pocket: a bite is seen, and nothing is used on anything by accident': {
     async run(game) {
       const picture = (id) =>
-        game.run(`document.querySelector('.item[data-id="${id}"] > img:not(.laid)')?.getAttribute('src') ?? ''`);
-      const label = (id) => game.run(`document.querySelector('.item[data-id="${id}"]').getAttribute('aria-label')`);
-      const laid = () => game.run(`document.querySelector('.item .laid')?.parentElement.dataset.id ?? ''`);
+        game.run(`document.querySelector('.item[data-id="${id}"] > img')?.getAttribute('src') ?? ''`);
       const puppet = () => game.run(`running.show.cast(running.state).find((c) => c.id === 'cake').puppet`);
-      const combine = async (item, on) => {
-        await game.tap(`.item[data-id="${item}"]`);
-        await game.tap(`.item[data-id="${on}"]`);
-        await game.until('running.busy || document.querySelector(".line")');
-      };
+      const held = () => game.run('running.inventory.held?.id ?? ""');
       await game.spot('cake', 'hook');
-      const [cake, rope] = [await picture('cake'), await picture('rope')];
+      const items = await game.run('running.state.items.join()');
 
-      // The rope holds on to something until it is let go of again.
-      await combine('rope', 'cake');
-      await game.settle();
-      assert.deepEqual([await label('cake'), await laid()], ['roped cake', '']);
-      assert.ok((await picture('cake')) !== cake && (await picture('rope')) !== rope);
-      await game.sleep(1000);
-      await game.shot(`${folder}/check-pocket-roped.png`);
-      await combine('cake', 'rope');
-      await game.settle();
-      assert.deepEqual([await picture('cake'), await picture('rope')], [cake, rope]);
-
-      // Two other things lie on each other for as long as that is what is talked about.
-      await combine('diploma', 'cake');
-      await game.settle();
-      assert.equal(await laid(), 'cake');
-      await game.sleep(600);
-      await game.shot(`${folder}/check-pocket-together.png`);
+      // Nothing here is meant for anything else in the pocket: a click takes the other thing in the hand.
+      const before = await game.state();
+      for (const id of ['rope', 'cake', 'diploma', 'hook', 'rope', 'diploma', 'cake', 'hook', 'cake']) {
+        await game.tap(`.item[data-id="${id}"]`);
+        assert.equal(await held(), id);
+        const label = await game.run('document.querySelector(".cursor .label").textContent');
+        assert.ok(!label.startsWith('Use '), label);
+      }
+      assert.equal(await game.run('running.state.items.join()'), items);
+      assert.deepEqual(await game.state(), before);
 
       // The bull has the cake in his mouth, and then he has bitten it.
+      const whole = await picture('cake');
       assert.equal(await puppet(), 'cake');
-      await game.tap('.item[data-id="cake"]');
       await game.tap('.hotspots [data-id="bull"]');
       await game.until('!document.querySelector(\'.item[data-id="cake"]\')');
       await game.settle();
       const bitten = await picture('cake');
-      assert.ok(bitten && bitten !== cake);
+      assert.ok(bitten && bitten !== whole);
       assert.equal(await puppet(), 'cake-2');
       await game.sleep(1000);
       await game.shot(`${folder}/check-pocket-bitten.png`);

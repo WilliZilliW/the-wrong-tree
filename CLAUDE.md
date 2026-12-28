@@ -96,7 +96,7 @@ Also useful:
 
 What this means in practice:
 
-- Almost every object and wrong combination has its own funny response.
+- Almost every object, and every item used on a place or a person, has its own funny response. Carried items are different: see the design principles.
 - Dialogue choices are jokes in themselves, and the player can try them all without being punished.
 - The player cannot die or get stuck.
 - The current goal is always visible, and hints go from a nudge to the full answer.
@@ -108,6 +108,8 @@ What this means in practice:
 The rules for puzzles, structure, interface, texts, hints and access are in `src/engine/docs/game-design.md`. Read them before designing or building anything, and refer to them by number. On top of them, in this game:
 
 - A wrong solution always earns a joke, never just "that doesn't work".
+- Two carried items can be used on each other only when they are meant to be combined. A click on any other item takes that one in the hand, without a joke. Decided by Vili on 28 December 2026.
+- What a text says has happened to a thing is seen in its picture, in the scene and in the inventory.
 - Puzzle logic is odd but consistent: the clue is always visible before the solution.
 - No pixel hunting: hotspots are generous and their name shows beside the cursor on hover, without a frame. One key shows them all with frames.
 

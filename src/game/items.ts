@@ -1,26 +1,13 @@
 import type { ItemDef } from '../engine/core/types';
-import { bites, isRoped, type Knot, type State, type Talk, type TreeFlags, tied } from './state';
-
-/** What the rope holds is called so, and looks so. */
-const roped =
-  (item: string, name: string) =>
-  (state: State): string =>
-    isRoped(state, item) ? `roped ${name}` : name;
-
-const ON_THE_ROPE: Record<Exclude<Knot, 'none'>, string> = {
-  cake: 'One end is tied round me, and the other round a cake. We are all in the same boat.',
-  hook: 'One end is tied round me, and the other round a hook. All that is missing is a fish with patience.',
-  page: 'One end is tied round me, and the other round my education. I have never held on to it so firmly.',
-  satchel: 'One end is tied round me, and the other round the post. If I run, it will have to come along.',
-};
+import { bites, type Talk, type TreeFlags, tied } from './state';
 
 export const items: Record<string, ItemDef<TreeFlags>> = {
   diploma: {
-    name: roped('diploma', 'diploma'),
+    name: 'diploma',
     look: (turn) => turn.talk('diploma'),
   },
   blank: {
-    name: roped('blank', 'diploma, blank side up'),
+    name: 'diploma, blank side up',
     look: (turn) => turn.talk('blank'),
   },
   rope: {
@@ -31,15 +18,13 @@ export const items: Record<string, ItemDef<TreeFlags>> = {
             'One end is tied round me. The other end is under a bull.',
             'Four men of Bergen tied the knot, and they were paid by the knot.',
           ])
-        : turn.state.flags.knot !== 'none'
-          ? turn.say(ON_THE_ROPE[turn.state.flags.knot])
-          : turn.vary('rope-free', [
-              'It is still tied round me. They take it for a tail, and I have stopped correcting them.',
-              'It was to bring me home. It has come along instead.',
-            ]),
+        : turn.vary('rope-free', [
+            'It is still tied round me. They take it for a tail, and I have stopped correcting them.',
+            'It was to bring me home. It has come along instead.',
+          ]),
   },
   cake: {
-    name: roped('cake', 'cake'),
+    name: 'cake',
     look: (turn) => {
       const by = bites(turn.state);
       if (by === 2)
@@ -59,7 +44,7 @@ export const items: Record<string, ItemDef<TreeFlags>> = {
     },
   },
   hook: {
-    name: roped('hook', 'boat-hook'),
+    name: 'boat-hook',
     look: (turn) =>
       turn.vary('hook', [
         'A long pole with a hook at the end, for pulling things nearer that would rather not come.',
@@ -75,7 +60,7 @@ export const items: Record<string, ItemDef<TreeFlags>> = {
       ]),
   },
   note: {
-    name: roped('note', 'weighty note'),
+    name: 'weighty note',
     look: (turn) =>
       turn.say('It says nothing at all, and it needs both hands. I have never written anything better.'),
   },
@@ -85,7 +70,7 @@ export const items: Record<string, ItemDef<TreeFlags>> = {
       turn.say('“To Lady Holm. This is Mr Climb.” It is due on Thursday. The address is ten steps away.'),
   },
   satchel: {
-    name: roped('satchel', 'satchel'),
+    name: 'satchel',
     look: (turn) =>
       turn.vary('satchel', [
         'Eleven letters, all of them the same. The top one is for a country that I have not insulted yet.',

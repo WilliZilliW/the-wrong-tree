@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { explore } from '../src/engine/core/explore';
 import { hotspotsFor, perform } from '../src/engine/core/rules';
 import { game } from '../src/game/game';
-import { answerFor, answerForBoth } from '../src/game/replies';
+import { answerFor } from '../src/game/replies';
 
 const all = explore(game, (s) => s.flags.act === 'over', { limit: 400_000 });
 const free = all.visited.filter((s) => !s.talk);
@@ -15,13 +15,6 @@ describe('jokes', () => {
           .filter((item) => !spot.use?.[item] && answerFor(state, item, spot.id) === undefined)
           .map((item) => `${state.view}: ${item} on ${spot.id}`),
       ),
-    );
-    expect([...new Set(missing)]).toEqual([]);
-  });
-
-  it('has an answer for every two things that he can carry at once', () => {
-    const missing = free.flatMap(({ items }) =>
-      items.flatMap((a) => items.filter((b) => a < b && !answerForBoth(a, b)).map((b) => `${a}+${b}`)),
     );
     expect([...new Set(missing)]).toEqual([]);
   });

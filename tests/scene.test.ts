@@ -1,10 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { explore } from '../src/engine/core/explore';
-import { newGame, perform, talkOptions } from '../src/engine/core/rules';
-import { saveSlot } from '../src/engine/core/save';
+import { newGame, perform, possibleActions, talkOptions } from '../src/engine/core/rules';
 import type { Action, GameState } from '../src/engine/core/types';
 import { game } from '../src/game/game';
-import { KNOTS, type TreeFlags } from '../src/game/state';
+import { bites, type TreeFlags } from '../src/game/state';
 
 type S = GameState<TreeFlags>;
 const click = (hotspot: string): Action => ({ type: 'click', hotspot });
@@ -97,39 +96,23 @@ describe('the opening scene', () => {
     expect(state.flags.stones).toBe(0);
   });
 
-  it('ties the rope to one thing at a time, and lets go of it again', () => {
-    const both = (item: string, on: string): Action => ({ type: 'combine', item, on });
+  it('gives the cake back with one bite more every time somebody has had it', () => {
     const start = play([click('cake')]);
-    const anchor = play([both('rope', 'cake')], start.state);
-    expect(anchor.state.flags.knot).toBe('cake');
-    expect(anchor.said).toEqual(['-: I tie the rope to the cake. Now it is an anchor.']);
-    // The same page is held, whichever side is up.
-    const page = play(
-      [both('diploma', 'rope'), { type: 'look', item: 'diploma' }, say('[Turn')],
-      anchor.state,
-    );
-    expect(page.state.flags.knot).toBe('page');
-    expect(play([both('rope', 'blank')], page.state).state.flags.knot).toBe('none');
-    // What he no longer has can not be tied to anything.
-    expect(play([use('cake', 'bull')], anchor.state).state.flags.knot).toBe('none');
-    expect(play([use('cake', 'bull')], anchor.state).state.items.sort()).toEqual(['cake', 'diploma', 'rope']);
-    // In the meadow the hook has better things to do.
-    expect(play([click('hook'), both('hook', 'rope')]).state.flags.knot).toBe('none');
+    expect(bites(start.state)).toBe(1);
+    const after = play([use('cake', 'bull')], start.state);
+    expect([bites(after.state), after.state.items.includes('cake')]).toEqual([2, true]);
+    expect(bites(play(toCourt).state)).toBe(3);
   });
 
-  it('never has a rope round something that he does not carry', () => {
+  it('uses two carried things on each other only if they are meant for it', () => {
+    // No puzzle of the opening scene is solved in the pocket. A pair that is meant to be is added here by name.
+    const meant: string[] = [];
     const { visited } = explore(game, (s) => s.flags.act === 'over', { limit: 400_000 });
-    const lost = visited.filter(
-      ({ flags, items }) => flags.knot !== 'none' && !items.some((item) => KNOTS[item] === flags.knot),
+    const pairs = visited.flatMap((s) =>
+      possibleActions(game, s).flatMap((a) =>
+        a.type === 'combine' ? [[a.item, a.on].sort().join('+')] : [],
+      ),
     );
-    expect(lost.map(({ view, flags, items }) => `${view}: ${flags.knot}, ${items}`)).toEqual([]);
-  });
-
-  it('goes on from a save that knows nothing of knots', () => {
-    const { state } = play(toCourt);
-    const { knot: _, ...flags } = state.flags;
-    const file = JSON.stringify({ game: game.id, version: 1, state: { ...state, flags } });
-    const slot = saveSlot(game, { getItem: () => file, setItem: () => {}, removeItem: () => {} });
-    expect(slot.read()).toEqual(state);
+    expect([...new Set(pairs)].sort()).toEqual(meant);
   });
 });

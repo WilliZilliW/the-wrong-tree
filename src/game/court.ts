@@ -5,7 +5,6 @@ import {
   FIRST,
   JUDGE,
   LADY,
-  letGo,
   ROWAN,
   SALLOW,
   SECOND,
@@ -306,7 +305,7 @@ function yawn(turn: T): void {
 }
 
 function chew(turn: T): void {
-  letGo(turn, 'cake');
+  turn.drop('cake');
   turn.set({ cake: 'eaten', heard: true });
   turn.cue('chews');
   turn.tell('I take a bite. My jaws close, and that is the last anyone hears from me for some time.');
@@ -320,7 +319,7 @@ function chew(turn: T): void {
 }
 
 function file(turn: T): void {
-  letGo(turn, 'note');
+  turn.drop('note');
   turn.set({ note: 'filed', heard: true });
   turn.cue('weighs-note');
   turn.tell('Mr Yew lays the page on the scales. The table groans.');

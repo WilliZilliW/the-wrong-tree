@@ -11,7 +11,7 @@ export async function open(url, from, { settings, ...window } = {}) {
     ...(from && {
       'the-wrong-tree.save.auto': {
         game: 'the-wrong-tree',
-        version: 2,
+        version: 1,
         savedAt: '',
         state: {
           view: 'meadow',
