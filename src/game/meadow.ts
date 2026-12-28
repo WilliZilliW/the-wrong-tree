@@ -36,7 +36,7 @@ function climb(turn: T): void {
   turn.cue('climb');
   turn.drop('hook');
   turn.drop('cake');
-  turn.say({ text: 'Up! A graduate always finds a way out of a', mood: 'smug' });
+  turn.say({ text: 'Up! A graduate always finds a way out of a—', mood: 'smug' });
   turn.cue('tree-wakes');
   turn.tell('The tree opens her eyes.');
   turn.say({ speaker: LADY, text: 'Sir.', mood: 'outraged', others: { hero: 'startled' } });
@@ -293,7 +293,7 @@ export const arrest: Talk = {
         { speaker: LADY, text: 'It is a stranger, Holm. A *complete* one.', mood: 'outraged' },
         {
           speaker: BAILIFF,
-          text: 'Then in the name of the law, and after due consideration, I hereby',
+          text: 'Then in the name of the law, and after due consideration, I hereby…',
           mood: 'grave',
         },
         {
