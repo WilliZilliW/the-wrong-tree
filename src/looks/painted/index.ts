@@ -19,9 +19,48 @@ interface Sheet {
 const SHEETS = list.sheets as unknown as Record<string, Sheet>;
 const LAYERS = list.layers as unknown as Record<string, [number, number, number, number]>;
 
+/** The tooth of the paper: light and dark specks, a little longer than they are wide, as from a pencil. */
+function tooth(): HTMLCanvasElement {
+  const canvas = document.createElement('canvas');
+  canvas.width = 128;
+  canvas.height = 128;
+  const ctx = canvas.getContext('2d') as Ctx;
+  let seed = 7;
+  const next = (): number => {
+    seed = (seed * 16807) % 2147483647;
+    return seed / 2147483647;
+  };
+  for (let i = 0; i < 2600; i++) {
+    ctx.fillStyle = i % 2 ? 'rgb(255 250 235 / 26%)' : 'rgb(70 40 30 / 17%)';
+    ctx.fillRect(next() * 128, next() * 128, 1 + next(), 1 + next() * 2.4);
+  }
+  return canvas;
+}
+
+/** A face that the game has drawn itself gets the paper of the painting under it. */
+function grained(drawing: Drawing<HTMLCanvasElement>, grain: HTMLCanvasElement): Drawing<HTMLCanvasElement> {
+  const { width, height } = drawing.source;
+  const canvas = document.createElement('canvas');
+  canvas.width = width;
+  canvas.height = height;
+  const ctx = canvas.getContext('2d') as Ctx;
+  ctx.drawImage(drawing.source, 0, 0);
+  ctx.globalCompositeOperation = 'source-atop';
+  ctx.fillStyle = ctx.createPattern(grain, 'repeat') as CanvasPattern;
+  ctx.fillRect(0, 0, width, height);
+  return { ...drawing, source: canvas };
+}
+
 /** The drawn figures, with every part that has been painted exchanged for its painting. Faces stay drawn. */
 function dressed(sheets: Record<string, HTMLImageElement>): Record<string, DrawnPuppet> {
   const everybody = people(washBrush);
+  const painted = new Set(Object.values(SHEETS).flatMap(({ parts }) => parts.flatMap(({ names }) => names)));
+  const grain = tooth();
+  for (const [who, { parts }] of Object.entries(everybody))
+    for (const part of parts)
+      for (const [shows, drawing] of Object.entries(part.drawings))
+        if (!painted.has(`${who}/${part.id}/${shows}`) && (drawing.source as HTMLCanvasElement).width > 0)
+          part.drawings[shows] = grained(drawing as Drawing<HTMLCanvasElement>, grain);
   for (const [name, { scale, parts }] of Object.entries(SHEETS))
     for (const { names, at, size } of parts) {
       const [w, h] = [Math.round(size[0] * scale), Math.round(size[1] * scale)];

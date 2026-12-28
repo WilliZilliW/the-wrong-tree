@@ -24,6 +24,22 @@ def alpha(name):
     return np.asarray(Image.open(os.path.join(drawn, f"{name}.png")).convert("RGBA"))[..., 3].astype(np.float32) / 255
 
 
+def drawing(name):
+    return np.asarray(Image.open(os.path.join(drawn, f"{name}.png")).convert("RGB")).astype(np.float32)
+
+
+def recoloured(painting, original, a, spread, light, colour):
+    """The painter likes brown better than purple. In broad strokes the colours go back to those of the drawing, and
+    everything finer than that stays as it was painted."""
+    def broad(image):
+        weight = cv2.GaussianBlur(a, (0, 0), spread) + 1e-4
+        return cv2.GaussianBlur(image * a[..., None], (0, 0), spread) / weight[..., None]
+
+    lab, goal = (cv2.cvtColor(i / 255, cv2.COLOR_RGB2LAB) for i in (painting, original))
+    lab += (broad(goal) - broad(lab)) * np.array([light, colour, colour], np.float32)
+    return np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB), 0, 1) * 255
+
+
 def larger(image, sharpen):
     """To the size of the stage. What gets soft on the way is sharpened a little."""
     big = cv2.resize(image, (WIDE, HIGH), interpolation=cv2.INTER_LANCZOS4)
@@ -47,10 +63,12 @@ for name in layout:
     # The brush never stops exactly at the line. The edge is drawn in a little, so that no paper is left round it.
     inner = cv2.erode(a, np.ones((3, 3), np.uint8))
     soft = cv2.GaussianBlur(inner, (0, 0), 0.7)
-    total += save(f"sheet-{name}", picture(name), soft)
+    total += save(f"sheet-{name}", recoloured(picture(name), drawing(f"sheet-{name}"), a, 9, 0.55, 0.85), soft)
 layers = {}
 for name in ("meadow", "court", "waiting", "end"):
-    big = larger(picture(name), 0.6)
+    painting = picture(name)
+    whole = np.ones(painting.shape[:2], np.float32)
+    big = larger(recoloured(painting, drawing(f"place-{name}"), whole, 60, 0.35, 0.35), 0.6)
     total += save(name, big)
     for file in sorted(os.listdir(drawn)):
         if not file.startswith(f"layer-{name}-"):
