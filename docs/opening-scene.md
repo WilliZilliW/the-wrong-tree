@@ -1,8 +1,8 @@
 # The opening scene: plan
 
-**Status: draft of 28 December 2026, waiting for Vili's approval. Nothing here has been built.** Change the plan here first, then the code.
+**Status: approved by Vili on 28 December 2026.** Change the plan here first, then the code.
 
-Line numbers (l. 568) refer to `docs/source/holberg-klim-1845-en.txt`. **[ours]** marks what the book does not have. Rule numbers (P1, S2) refer to `src/engine/docs/game-design.md`. Sample lines show the tone and are not final.
+Line numbers (l. 568) refer to `docs/source/holberg-klim-1845-en.txt`, and those with fi (fi l. 770) to `docs/source/holberg-klim-1884-fi.txt`. **[ours]** marks what the book does not have. Rule numbers (P1, S2) refer to `src/engine/docs/game-design.md`. Sample lines show the tone and are not final.
 
 ## In one paragraph
 
@@ -14,7 +14,8 @@ Nicholas Climb wakes in a meadow inside the Earth with a bull standing on the ot
 
 - The player meets it as an insult, understands it as a rule and then exploits it.
 - The joke behind it: the hero is proud of his quick head and his diploma. Neither is worth anything. He is saved by pretending to be slow, and hired for his legs.
-- The book keeps the insult for the certificate months later (l. 816-832) and he has no common language with the trees at the trial (l. 591-595). We merge the two on purpose. Everyone understands everyone from the start **[ours]**.
+- The rule is the book's own and is explained at the trial: whoever sees at once what is meant is thought to lack judgment (fi l. 766-778, left out of the English). The judge is admired because she hardly believes that she has understood anything before she has heard it three or four times (fi l. 808-811). The insult comes back months later in his certificate (l. 816-832).
+- In the book he has no common language with the trees at the trial (l. 591-595) and only looks on. Here everyone understands everyone from the start, so that he can talk himself into trouble **[ours]**.
 
 **The charge** is climbing a lady without an introduction. The book's own charge is never used, hinted at or joked about. Lady Holm is angry about manners and nothing else, and the joke is always on him.
 
@@ -24,7 +25,7 @@ Three pictures. The first is used twice.
 
 | Place | From the book | What is there |
 |---|---|---|
-| **The meadow**, sunrise. The sun is small and the sky curves upwards into land | l. 564-580 | The bull, the rope, the eagle he landed on with the boat-hook still in it, Lady Holm asleep on her feet, two other trees who step back when nobody is looking, the road to town |
+| **The meadow**, sunrise. The sun is small and the sky curves upwards into land | l. 564-580 | The bull, the rope, the eagle he landed on with the boat-hook still in it, the cake that came down after him, Lady Holm asleep on her feet, two other trees who step back when nobody is looking, the road to town |
 | **The waiting room** of the courthouse | [ours]. In the book he waits in the sheriff's house, l. 622 | Two gentlemen bowing in the doorway, Old Elder on the bench, Constable Rowan at the table of exhibits, Mr Sallow in his puddle, the notices, the door to the court |
 | **The courtroom** | l. 635-662 | The judge under her blanket, twelve assessors, the clerk with his scales, Mr Sloe, Mr Sallow, Lady Holm and the Bailiff ten steps away, the bar |
 
@@ -32,12 +33,12 @@ The end returns to the meadow, now with a cap, a satchel and a bull with a good 
 
 ## Characters
 
-All trees have a human face, bark that falls like draped cloth, roots for feet and leafy branches for arms, as in plates img15, img18 and img24.
+The trees are about as tall as a man (l. 630), so he does not vanish into a crown: he climbs a person of his own size, which is worse. All trees have a human face, bark that falls like draped cloth, roots for feet and leafy branches for arms, as in plates img15, img18 and img24.
 
 | Who | Tree | In one line | Faces and movements |
 |---|---|---|---|
 | **Nicholas Climb** | none | Graduate of Copenhagen. Tells every failure as a triumph | Proud, startled, offended, pleading, mouth full, yawning. Walks, bows, points, climbs, falls, runs |
-| **Lady Holm** | Lime in blossom, a bird's nest for a hat | Has never been so un-introduced in her life | Asleep, outraged, frosty, graciously satisfied. Slaps, turns away |
+| **Lady Holm** | Lime in blossom, a bird's nest for a hat | Has never been so un-introduced in her life. Sleeps with all her branches raised, as trees do | Asleep, outraged, frosty, graciously satisfied. Slaps, turns away |
 | **Bailiff Holm** | Holm oak | A man of importance who has not finished his sentence yet | Grave, shocked, moved |
 | **Justice Areca** | Palm (l. 645) | Judges with a blanket over her head, so that nothing hurries her | The blanket itself: breathes, tilts, puffs. The face shows only at the verdict |
 | **Mr Yew**, clerk | Yew with eleven branches (l. 921-924), here moved from the king's court | Writes eleven copies at once and weighs every document | Blank, pained, reverent. Eleven pens that write, stop and drop together |
@@ -53,7 +54,7 @@ All trees have a human face, bark that falls like draped cloth, roots for feet a
 
 | Item | From | Used for | Afterwards |
 |---|---|---|---|
-| **Cake** with one bite missing | In his pocket (l. 482) | 1. On the bull. 2. Eaten in court: it glues his jaws together, which makes a long pause | Eaten |
+| **Cake** with one bite missing | From the sky. In the book he throws it away on the way down and it goes on circling him (l. 482-488). Here it comes down a little after him | 1. On the bull. 2. Eaten in court: it glues his jaws together, which makes a long pause | Eaten |
 | **Boat-hook** | In the eagle (l. 525) | Pulls down Lady Holm's lowest branch | Exhibit A. He gets it back at the end |
 | **Rope** round his waist | From the start | Is the first problem. Cannot be untied | Exhibit B, "the tail". Stays round his waist |
 | **Diploma** from Copenhagen | In his coat | Its front harms him. Its blank back becomes the note | Filed in eleven copies, blank side up |
@@ -67,8 +68,10 @@ All trees have a human face, bark that falls like draped cloth, roots for feet a
 ```mermaid
 flowchart TD
   START([He wakes]) --> ROPE[The bull stands on the rope]
+  START --> PICK[Pick up the cake that came down after him]
   START --> HOOK[Pull the boat-hook out of the eagle]
   ROPE --> CAKE[Give the bull the cake: rope free, bull insulted]
+  PICK --> CAKE
   CAKE --> CLIMB{{Hook the nearest tree and climb}}
   HOOK --> CLIMB
   CLIMB --> COURT1[First answer in court is too quick]
@@ -167,7 +170,7 @@ The player hands it over himself. Nobody has ever seen anything like it. The hea
 
 **The rope.** He cannot run, climb or leave: the rope goes tight, and the bull is standing on it. The knot cannot be undone ("Four men of Bergen tied it, and they were paid by the knot"). Pulling the rope only earns a look. The cake makes the bull step back in disgust, gives him the cake back, and turns mild interest into a grievance.
 
-**The nearest tree.** The two other trees are further away every time he looks (the first sign that they are people). Only the one who is asleep stays where she is. Her lowest branch is just out of reach. The boat-hook reaches it.
+**The nearest tree.** The two other trees are further away every time he looks (the first sign that they are people). Only the one who is asleep stays where she is. She is no taller than he is, but she sleeps with her branches raised, and there is nothing below them to hold on to. The boat-hook brings one down.
 
 The bull never hurts anyone. It comes closer when the player acts, never by a clock, and stops at the end of its patience.
 
@@ -175,7 +178,7 @@ The bull never hurts anyone. It comes closer when the player acts, never by a cl
 
 1. **Waking up.** "I dreamed that our parish clerk was singing. It was not the clerk."
 2. **The eagle.** "It broke my fall. I regret to say that this was mutual."
-3. **The cake.** "One bite is missing. I stand by the decision to stop there."
+3. **The cake.** "It left me on the way down and arrived a little later. One bite is missing. I stand by the decision to stop there."
 4. **The knot.** "Four men of Bergen tied it, and they were paid by the knot."
 5. **A tree that has stepped back.** "It was nearer a moment ago. I must be more tired than I thought."
 6. **The arrest.** "Climb. Nicholas Climb." / A voice in the crowd: "He says it quite openly."
