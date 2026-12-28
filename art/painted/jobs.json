@@ -108,5 +108,15 @@
   "w": 1344,
   "h": 752,
   "seed": 4
+ },
+ {
+  "out": "paintings/p-five.png",
+  "images": [
+   "sources/sheet-five.png"
+  ],
+  "prompt": "Repaint these loose pieces of paper puppets as a hand-painted storybook illustration in watercolour and gouache on rough paper, visible brush strokes, soft pigment blooms, fine coloured pencil details, warm gentle light from the upper left, no black outlines. Tall pieces are tree trunks with rough painted bark, and the oval in each is a smooth empty place without a face. Rounded green pieces are leafy crowns full of small painted leaves. The widest trunk wears a dark red velvet robe with a white collar, and the long green leaves are the fronds of a palm. Small pieces are twigs with leaves, branches and roots. Keep every single piece exactly where it is, with the same outline, size and colour. The background stays plain empty cream paper, without any shadows on it.",
+  "w": 1344,
+  "h": 752,
+  "seed": 4
  }
 ]

@@ -16,6 +16,7 @@ const SHEETS: Record<string, string[]> = {
   two: ['sallow', 'rowan', 'elder'],
   three: ['first', 'second', 'beech'],
   four: ['birch', 'clerk', 'judge'],
+  five: ['oak', 'fir', 'judge-open'],
   hero: ['hero', 'hero-post', 'hero-tied'],
   bull: ['bull', 'eagle', 'cake', 'hook', 'page', 'letter'],
   bench: ['bench', 'scales'],

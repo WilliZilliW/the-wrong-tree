@@ -7,7 +7,7 @@ const [folder = 'art/painted/sources', url = 'http://localhost:5173/'] = process
 mkdirSync(folder, { recursive: true });
 const page = await openGame(new URL('art/painted/sheets.html', url).href);
 try {
-  await page.until('document.title === "ready"', 60_000);
+  await page.until('document.title === "ready" && window.sheets !== undefined', 60_000);
   const { pictures, layout } = await page.run('window.sheets');
   for (const [name, data] of Object.entries(pictures))
     writeFileSync(join(folder, `${name}.png`), Buffer.from(data.split(',')[1], 'base64'));

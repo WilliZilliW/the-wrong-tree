@@ -40,6 +40,32 @@ def recoloured(painting, original, a, spread, light, colour):
     return np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB), 0, 1) * 255
 
 
+def to_the_edge(painting):
+    """A painter leaves bare paper round a picture. Where it does, the paint beside it is stretched over the edge."""
+    colour = painting.max(2) - painting.min(2)
+    bare = [side.mean() < inside.mean() * 0.7 for side, inside in (
+        (colour[:, :4], colour[:, 24:40]), (colour[:, -4:], colour[:, -40:-24]))]
+    if not any(bare):
+        return painting
+    high, wide = painting.shape[:2]
+
+    def stretched(size, first, last, over=130):
+        at = np.arange(size, dtype=np.float32)
+        return at + first * np.clip(1 - at / over, 0, 1) ** 2 - last * np.clip(1 - (size - 1 - at) / over, 0, 1) ** 2
+
+    xs, ys = np.meshgrid(stretched(wide, 18, 18), stretched(high, 9, 9))
+    return np.clip(cv2.remap(painting, xs, ys, cv2.INTER_CUBIC), 0, 255)
+
+
+def no_bare_paper(painting, original):
+    """Where the painter has forgotten to paint, there is a white patch. It gets the colour of the drawing as a wash."""
+    lab, goal = (cv2.cvtColor(i / 255, cv2.COLOR_RGB2LAB) for i in (painting, original))
+    broad, there = (cv2.GaussianBlur(i, (0, 0), 7) for i in (lab, goal))
+    bare = np.clip((broad[..., :1] - there[..., :1] - 16) / 12, 0, 1)
+    lab += (there - broad) * cv2.GaussianBlur(bare, (0, 0), 5)[..., None] * 0.75
+    return np.clip(cv2.cvtColor(lab, cv2.COLOR_LAB2RGB), 0, 1) * 255
+
+
 def larger(image, sharpen):
     """To the size of the stage. What gets soft on the way is sharpened a little."""
     big = cv2.resize(image, (WIDE, HIGH), interpolation=cv2.INTER_LANCZOS4)
@@ -66,7 +92,7 @@ for name in layout:
     total += save(f"sheet-{name}", recoloured(picture(name), drawing(f"sheet-{name}"), a, 9, 0.55, 0.85), soft)
 layers = {}
 for name in ("meadow", "court", "waiting", "end"):
-    painting = picture(name)
+    painting = no_bare_paper(to_the_edge(picture(name)), drawing(f"place-{name}"))
     whole = np.ones(painting.shape[:2], np.float32)
     big = larger(recoloured(painting, drawing(f"place-{name}"), whole, 60, 0.35, 0.35), 0.6)
     total += save(name, big)
