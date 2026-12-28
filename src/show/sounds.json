@@ -1,0 +1,564 @@
+{
+  "bull": {
+    "files": ["bull.ogg", "bull.m4a"],
+    "bus": "effects",
+    "words": "the bull bellows",
+    "from": {
+      "page": "https://freesound.org/s/103428/",
+      "title": "bull 6 (C).wav",
+      "by": "confusion_music",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/103428.wav"
+    },
+    "seconds": 4.3,
+    "of": "2fwqpjtqhtkwr"
+  },
+  "hoofs": {
+    "files": ["hoofs.ogg", "hoofs.m4a"],
+    "bus": "effects",
+    "words": "something heavy comes galloping",
+    "from": {
+      "page": "https://freesound.org/s/175356/",
+      "title": "Horse Galloping.wav",
+      "by": "Max_Headroom",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/175356.wav"
+    },
+    "seconds": 2.2,
+    "of": "2q9foixg37ule"
+  },
+  "leaves": {
+    "files": ["leaves.ogg", "leaves.m4a"],
+    "bus": "ambience",
+    "words": "leaves rustle",
+    "from": {
+      "page": "https://freesound.org/s/368453/",
+      "title": "LeavesRustling.mp3",
+      "by": "SierraHWills",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/368453.wav"
+    },
+    "seconds": 5,
+    "of": "2r991we3zq1ft"
+  },
+  "bite": {
+    "files": ["bite.ogg", "bite.m4a"],
+    "bus": "effects",
+    "words": "a bite of cake",
+    "from": {
+      "page": "https://freesound.org/s/275015/",
+      "title": "Bite (Apple)",
+      "by": "wadaltmon",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/275015.wav"
+    },
+    "seconds": 0.7,
+    "of": "3e7o84q7pwxeh"
+  },
+  "gasp": {
+    "files": ["gasp.ogg", "gasp.m4a"],
+    "bus": "effects",
+    "words": "everybody gasps",
+    "from": {
+      "page": "https://freesound.org/s/324895/",
+      "title": "Crowd gasp.wav",
+      "by": "Adam_N",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/324895.wav"
+    },
+    "seconds": 1.5,
+    "of": "2ppvmxe3ih027"
+  },
+  "murmur": {
+    "files": ["murmur.ogg", "murmur.m4a"],
+    "bus": "ambience",
+    "words": "the court murmurs",
+    "from": {
+      "page": "https://freesound.org/s/260123/",
+      "title": "Indoor adult murmur, large group.wav",
+      "by": "SpliceSound",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/260123.wav"
+    },
+    "seconds": 21.5,
+    "of": "1ahls6ezqppdv"
+  },
+  "gavel": {
+    "files": ["gavel.ogg", "gavel.m4a"],
+    "bus": "effects",
+    "words": "the judge strikes the table",
+    "from": {
+      "page": "https://freesound.org/s/187705/",
+      "title": "Gavel - 3 Strikes with room reverb",
+      "by": "odditonic",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/187705.wav"
+    },
+    "seconds": 2,
+    "of": "hfh66vablv8d"
+  },
+  "yawn": {
+    "files": ["yawn.ogg", "yawn.m4a"],
+    "bus": "effects",
+    "words": "a long yawn",
+    "from": {
+      "page": "https://freesound.org/s/240139/",
+      "title": "Yawn (Male)",
+      "by": "Fortyseven203",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/240139.wav"
+    },
+    "seconds": 3.1,
+    "of": "1q8y4ac6b5qxn"
+  },
+  "pen": {
+    "files": ["pen.ogg", "pen.m4a"],
+    "bus": "effects",
+    "words": "a pen on paper",
+    "from": {
+      "page": "https://freesound.org/s/337086/",
+      "title": "writing - pen 01.wav",
+      "by": "Anthousai",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/337086.wav"
+    },
+    "seconds": 3,
+    "of": "eoierwpb75yo"
+  },
+  "door": {
+    "files": ["door.ogg", "door.m4a"],
+    "bus": "effects",
+    "words": "a heavy door opens",
+    "from": {
+      "page": "https://freesound.org/s/273466/",
+      "title": "Big door creak.wav",
+      "by": "jemburyturner",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/273466.wav"
+    },
+    "seconds": 2.3,
+    "of": "2crrztfuaeoho"
+  },
+  "bell": {
+    "files": ["bell.ogg", "bell.m4a"],
+    "bus": "effects",
+    "words": "a church bell",
+    "from": {
+      "page": "https://freesound.org/s/55044/",
+      "title": "church_bell.wav",
+      "by": "suonidigenova",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/55044.wav"
+    },
+    "seconds": 16.3,
+    "of": "wp1l66p8ajl3"
+  },
+  "blackbird": {
+    "files": ["blackbird.ogg", "blackbird.m4a"],
+    "bus": "ambience",
+    "words": "a blackbird sings",
+    "from": {
+      "page": "https://freesound.org/s/397061/",
+      "title": "Blackbird in Spring",
+      "by": "waxsocks",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/397061.wav"
+    },
+    "seconds": 18.3,
+    "of": "1kpd92gsci8lh"
+  },
+  "thud": {
+    "files": ["thud.ogg", "thud.m4a"],
+    "bus": "effects",
+    "words": "a thud",
+    "from": {
+      "page": "https://freesound.org/s/412125/",
+      "title": "Grassy thud",
+      "by": "Coolshows101sound",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/412125.wav"
+    },
+    "seconds": 0.3,
+    "of": "2x3qc4tircp8q"
+  },
+  "creak-1": {
+    "files": ["creak-1.ogg", "creak-1.m4a"],
+    "bus": "effects",
+    "words": "wood creaks",
+    "from": {
+      "page": "https://freesound.org/s/248258/",
+      "title": "floorboards creaking",
+      "by": "stondi",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/248258.wav"
+    },
+    "seconds": 1.2,
+    "of": "1nckhaqi3teqz"
+  },
+  "creak-2": {
+    "files": ["creak-2.ogg", "creak-2.m4a"],
+    "bus": "effects",
+    "words": "wood creaks",
+    "from": {
+      "page": "https://freesound.org/s/248258/",
+      "title": "floorboards creaking",
+      "by": "stondi",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/248258.wav"
+    },
+    "seconds": 0.8,
+    "of": "24jjgfobq5k33"
+  },
+  "rope": {
+    "files": ["rope.ogg", "rope.m4a"],
+    "bus": "effects",
+    "words": "the rope creaks",
+    "from": {
+      "page": "https://freesound.org/s/327921/",
+      "title": "Squeaking Leather Boot",
+      "by": "RuonVNiekerk",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/327921.wav"
+    },
+    "seconds": 1.2,
+    "of": "36y2tdm90paqt"
+  },
+  "scales-1": {
+    "files": ["scales-1.ogg", "scales-1.m4a"],
+    "bus": "effects",
+    "words": "the scales rattle",
+    "from": {
+      "page": "https://freesound.org/s/431156/",
+      "title": "Rattling_chain_necklace_01.wav",
+      "by": "_Stregone_",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/431156.wav"
+    },
+    "seconds": 2,
+    "of": "1dmmc130krxk"
+  },
+  "scales-2": {
+    "files": ["scales-2.ogg", "scales-2.m4a"],
+    "bus": "effects",
+    "words": "the scales rattle",
+    "from": {
+      "page": "https://freesound.org/s/431156/",
+      "title": "Rattling_chain_necklace_01.wav",
+      "by": "_Stregone_",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/431156.wav"
+    },
+    "seconds": 1.7,
+    "of": "y2n12l7oj5co"
+  },
+  "chew": {
+    "files": ["chew.ogg", "chew.m4a"],
+    "bus": "effects",
+    "words": "chewing",
+    "from": {
+      "page": "https://freesound.org/s/370297/",
+      "title": "chewing.wav",
+      "by": "Closetwalrus",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/eval/370297.wav"
+    },
+    "seconds": 3.6,
+    "of": "trcynxpzqluj"
+  },
+  "drops-1": {
+    "files": ["drops-1.ogg", "drops-1.m4a"],
+    "bus": "effects",
+    "words": "drops of water",
+    "from": {
+      "page": "https://freesound.org/s/197886/",
+      "title": "drops1.WAV",
+      "by": "Millavsb",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/197886.wav"
+    },
+    "seconds": 1.5,
+    "of": "9x1ath3j682m"
+  },
+  "drops-2": {
+    "files": ["drops-2.ogg", "drops-2.m4a"],
+    "bus": "effects",
+    "words": "drops of water",
+    "from": {
+      "page": "https://freesound.org/s/197886/",
+      "title": "drops1.WAV",
+      "by": "Millavsb",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/197886.wav"
+    },
+    "seconds": 1.6,
+    "of": "2j9ofptdjsdng"
+  },
+  "snort": {
+    "files": ["snort.ogg", "snort.m4a"],
+    "bus": "effects",
+    "words": "the bull snorts",
+    "from": {
+      "page": "https://freesound.org/s/32043/",
+      "title": "horse snort 2.wav",
+      "by": "ERH",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/32043.wav"
+    },
+    "seconds": 1.4,
+    "of": "34g8ybwada32e"
+  },
+  "hoof-1": {
+    "files": ["hoof-1.ogg", "hoof-1.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/321954/",
+      "title": "Horse_Spinning_In_Dirt 01.WAV",
+      "by": "n_audioman",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/321954.wav"
+    },
+    "seconds": 0.5,
+    "of": "2zb3pl4r5cv1z"
+  },
+  "hoof-2": {
+    "files": ["hoof-2.ogg", "hoof-2.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/321954/",
+      "title": "Horse_Spinning_In_Dirt 01.WAV",
+      "by": "n_audioman",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/321954.wav"
+    },
+    "seconds": 0.4,
+    "of": "24wi4uuq8h9b5"
+  },
+  "hoof-3": {
+    "files": ["hoof-3.ogg", "hoof-3.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/321954/",
+      "title": "Horse_Spinning_In_Dirt 01.WAV",
+      "by": "n_audioman",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/321954.wav"
+    },
+    "seconds": 0.4,
+    "of": "3vb2p1a0plzlv"
+  },
+  "hoof-4": {
+    "files": ["hoof-4.ogg", "hoof-4.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/321954/",
+      "title": "Horse_Spinning_In_Dirt 01.WAV",
+      "by": "n_audioman",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/321954.wav"
+    },
+    "seconds": 0.5,
+    "of": "3mq21lwnl5nm1"
+  },
+  "cloth": {
+    "files": ["cloth.ogg", "cloth.m4a"],
+    "bus": "effects",
+    "words": "a blanket is pulled away",
+    "from": {
+      "page": "https://freesound.org/s/161415/",
+      "title": "cape-swoosh",
+      "by": "CosmicEmbers",
+      "licence": "CC BY 3.0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/161415.wav"
+    },
+    "seconds": 1.3,
+    "of": "3aaf3mh0fi03b"
+  },
+  "spit": {
+    "files": ["spit.ogg", "spit.m4a"],
+    "bus": "effects",
+    "words": "somebody spits",
+    "from": {
+      "page": "https://freesound.org/s/352389/",
+      "title": "NPX Breath and Spit %22tuh%22 2.wav",
+      "by": "noahpardo",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/352389.wav"
+    },
+    "seconds": 1.5,
+    "of": "2s8ksxnsz9zd0"
+  },
+  "jump": {
+    "files": ["jump.ogg", "jump.m4a"],
+    "bus": "effects",
+    "words": "somebody lands on his feet",
+    "from": {
+      "page": "https://freesound.org/s/422419/",
+      "title": "Jump end.wav",
+      "by": "BehanSean",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/422419.wav"
+    },
+    "seconds": 0.5,
+    "of": "wuy3ncj9mk4a"
+  },
+  "grass-1": {
+    "files": ["grass-1.ogg", "grass-1.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/335176/",
+      "title": "Walking_Grass.wav",
+      "by": "jorgepotter",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/335176.wav"
+    },
+    "seconds": 0.4,
+    "of": "240ixelmn0ktg"
+  },
+  "grass-2": {
+    "files": ["grass-2.ogg", "grass-2.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/335176/",
+      "title": "Walking_Grass.wav",
+      "by": "jorgepotter",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/335176.wav"
+    },
+    "seconds": 0.6,
+    "of": "1pm9h5mt31o9u"
+  },
+  "grass-3": {
+    "files": ["grass-3.ogg", "grass-3.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/335176/",
+      "title": "Walking_Grass.wav",
+      "by": "jorgepotter",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/335176.wav"
+    },
+    "seconds": 0.3,
+    "of": "227t96ubx10fs"
+  },
+  "grass-4": {
+    "files": ["grass-4.ogg", "grass-4.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/335176/",
+      "title": "Walking_Grass.wav",
+      "by": "jorgepotter",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/335176.wav"
+    },
+    "seconds": 0.5,
+    "of": "213q7u3cwp2pu"
+  },
+  "boards-1": {
+    "files": ["boards-1.ogg", "boards-1.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "by": "gmarchisio",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/168258.wav"
+    },
+    "seconds": 0.4,
+    "of": "bqk21okv9gpb"
+  },
+  "boards-2": {
+    "files": ["boards-2.ogg", "boards-2.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "by": "gmarchisio",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/168258.wav"
+    },
+    "seconds": 0.3,
+    "of": "17jm9p6j5glnl"
+  },
+  "boards-3": {
+    "files": ["boards-3.ogg", "boards-3.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "by": "gmarchisio",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/168258.wav"
+    },
+    "seconds": 0.3,
+    "of": "msmfcil5ljzj"
+  },
+  "boards-4": {
+    "files": ["boards-4.ogg", "boards-4.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "by": "gmarchisio",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/168258.wav"
+    },
+    "seconds": 0.3,
+    "of": "20l4wmtgc4e0l"
+  },
+  "boards-5": {
+    "files": ["boards-5.ogg", "boards-5.m4a"],
+    "bus": "effects",
+    "from": {
+      "page": "https://freesound.org/s/168258/",
+      "title": "Footsteps on Wood",
+      "by": "gmarchisio",
+      "licence": "CC0",
+      "file": "https://huggingface.co/datasets/Fhrozen/FSD50k/resolve/main/clips/dev/168258.wav"
+    },
+    "seconds": 0.4,
+    "of": "250n2fosy9rrj"
+  },
+  "village": {
+    "files": ["village.ogg", "village.m4a"],
+    "bus": "music",
+    "words": "an old tune in the village",
+    "from": {
+      "page": "https://incompetech.com/music/royalty-free/music.html",
+      "title": "The Britons",
+      "by": "Kevin MacLeod (incompetech.com)",
+      "licence": "CC BY 4.0",
+      "file": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Britons.mp3"
+    },
+    "bar": 1.3333333333333333,
+    "seconds": 64,
+    "of": "5npavyvo6avq"
+  },
+  "court": {
+    "files": ["court.ogg", "court.m4a"],
+    "bus": "music",
+    "words": "stuffy music for a court",
+    "from": {
+      "page": "https://incompetech.com/music/royalty-free/music.html",
+      "title": "Sinfonia Number 5",
+      "by": "Kevin MacLeod (incompetech.com)",
+      "licence": "CC BY 4.0",
+      "file": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sinfonia%20Number%205.mp3"
+    },
+    "seconds": 60,
+    "of": "3od597yr8zj79"
+  },
+  "lively": {
+    "files": ["lively.ogg", "lively.m4a"],
+    "bus": "music",
+    "words": "off on an errand",
+    "from": {
+      "page": "https://incompetech.com/music/royalty-free/music.html",
+      "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
+      "by": "Kevin MacLeod (incompetech.com)",
+      "licence": "CC BY 4.0",
+      "file": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brandenburg%20Concerto%20No.%204%20in%20G%2C%20Movement%20I%20(Allegro)%2C%20BWV%201049.mp3"
+    },
+    "seconds": 60,
+    "of": "3fmow4kr5b933"
+  }
+}

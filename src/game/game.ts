@@ -18,6 +18,7 @@ export const game: GameDef<TreeFlags> = {
   talks: { arrest, elder, constable, sallow, ...papers, ...questions },
   hints,
   marksTried: true,
+  over: ({ flags }) => flags.act === 'over',
   useAnything: (turn, item, spot) => useAnything(turn, item, spot.id),
   after: (turn, action) => {
     const { act, insulted, anger } = turn.state.flags;

@@ -59,8 +59,9 @@ const place = asked.get('place');
 if (place) {
   canvas.width = 1920;
   canvas.height = 1080;
-  const { passes, layers = [] } = art.paint({ view: place } as never);
-  for (const paint of passes.picture ?? []) paint(ctx);
+  const { passes, layers = [] } =
+    art.paint({ view: place } as never, undefined, { language: 'en', say: (text) => text }) ?? {};
+  for (const paint of passes?.picture ?? []) paint(ctx);
   for (const layer of layers) for (const paint of layer.paint) paint(ctx);
 } else {
   const [w, h, across] = [440, 520, 6];

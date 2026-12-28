@@ -48,13 +48,3 @@ body {
   width: max(44px, calc(98 * var(--u)));
   height: max(44px, calc(98 * var(--u)));
 }
-
-/* Many answers go side by side, below the faces: half of a joke is how it is received. */
-.captions .options:has(> :nth-child(4)) {
-  display: grid;
-  grid-template-columns: repeat(2, auto);
-}
-
-.captions .options:has(> :nth-child(4)) button {
-  max-width: calc(490 * var(--u));
-}

@@ -12,6 +12,8 @@
     "test:engine": "vitest run --root src/engine --dir src/engine/tests",
     "format": "biome check --write .",
     "playtest": "node tools/playthrough.mjs & play=$!; node tools/checks.mjs; checks=$?; wait $play && exit $checks",
+    "sounds": "node src/engine/tools/sound.mjs",
+    "find-sound": "node src/engine/tools/find-sound.mjs",
     "publish-pages": "node tools/publish.mjs"
   },
   "dependencies": {

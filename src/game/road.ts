@@ -111,5 +111,4 @@ function chase(turn: T): void {
     },
   );
   turn.cue('away');
-  turn.tell('Here ends the opening scene.');
 }

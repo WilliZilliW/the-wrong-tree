@@ -1,0 +1,38 @@
+import { freesound, incompetech } from '../src/engine/core/recordings';
+import type { SoundPlan } from '../src/engine/core/sound-plan';
+export const plan: SoundPlan = {
+  out: 'public/sounds',
+  made: 'src/show/sounds.json',
+  sounds: {
+    "bull": { is: freesound("dev/103428", "bull 6 (C).wav", "confusion_music", 'CC BY 3.0'), words: "the bull bellows", like: "a bull bellows" },
+    "hoofs": { is: freesound("dev/175356", "Horse Galloping.wav", "Max_Headroom", 'CC0'), cuts: [[0.5, 2.7]], words: "something heavy comes galloping", like: "a horse gallops" },
+    "leaves": { is: freesound("dev/368453", "LeavesRustling.mp3", "SierraHWills", 'CC0'), words: "leaves rustle", bus: "ambience", overlap: 1.5, like: "leaves rustle in a tree" },
+    "bite": { is: freesound("dev/275015", "Bite (Apple)", "wadaltmon", 'CC0'), words: "a bite of cake", like: "a bite of an apple" },
+    "gasp": { is: freesound("dev/324895", "Crowd gasp.wav", "Adam_N", 'CC0'), cuts: [[0.5, 2.0]], words: "everybody gasps", like: "a crowd of people gasps in shock" },
+    "murmur": { is: freesound("dev/260123", "Indoor adult murmur, large group.wav", "SpliceSound", 'CC0'), words: "the court murmurs", overlap: 0.5, like: "many people murmur in a room" },
+    "gavel": { is: freesound("eval/187705", "Gavel - 3 Strikes with room reverb", "odditonic", 'CC BY 3.0'), words: "the judge strikes the table", like: "a judge strikes a wooden gavel" },
+    "yawn": { is: freesound("dev/240139", "Yawn (Male)", "Fortyseven203", 'CC0'), words: "a long yawn" },
+    "pen": { is: freesound("dev/337086", "writing - pen 01.wav", "Anthousai", 'CC0'), words: "a pen on paper", cuts: [[1, 4]], like: "a pen writes on paper" },
+    "door": { is: freesound("dev/273466", "Big door creak.wav", "jemburyturner", 'CC0'), cuts: [[1, 3.3]], words: "a heavy door opens", like: "a heavy wooden door creaks open" },
+    "bell": { is: freesound("dev/55044", "church_bell.wav", "suonidigenova", 'CC0'), words: "a church bell" },
+    "blackbird": { is: freesound("dev/397061", "Blackbird in Spring", "waxsocks", 'CC0'), words: "a blackbird sings", overlap: 2 },
+    thud: { is: freesound('dev/412125', 'Grassy thud', 'Coolshows101sound', 'CC BY 3.0'), words: 'a thud' },
+    creak: { is: freesound('eval/248258', 'floorboards creaking', 'stondi', 'CC0'), words: 'wood creaks', cuts: [[0.05, 1.2], [1.62, 2.45]] },
+    rope: { is: freesound('eval/327921', 'Squeaking Leather Boot', 'RuonVNiekerk', 'CC BY 3.0'), words: 'the rope creaks', cuts: [[1.24, 2.45]] },
+    scales: { is: freesound('dev/431156', 'Rattling_chain_necklace_01.wav', '_Stregone_', 'CC0'), words: 'the scales rattle', cuts: [[0.02, 2], [3.28, 5]] },
+    chew: { is: freesound('eval/370297', 'chewing.wav', 'Closetwalrus', 'CC0'), words: 'chewing' },
+    drops: { is: freesound('dev/197886', 'drops1.WAV', 'Millavsb', 'CC0'), words: 'drops of water', cuts: [[0.44, 1.9], [2.25, 3.9]] },
+    snort: { is: freesound('dev/32043', 'horse snort 2.wav', 'ERH', 'CC BY 3.0'), cuts: [[0.55, 1.95]], words: 'the bull snorts', like: 'a bull or a horse snorts' },
+    hoof: { is: freesound('dev/321954', 'Horse_Spinning_In_Dirt 01.WAV', 'n_audioman', 'CC BY 3.0'), like: 'hoof steps on the ground', lufs: -30, cuts: [[6.17, 6.7], [9.53, 9.9], [10.42, 10.78], [12.3, 12.8]] },
+    cloth: { is: freesound('dev/161415', 'cape-swoosh', 'CosmicEmbers', 'CC BY 3.0'), cuts: [[0.4, 1.7]], words: 'a blanket is pulled away', like: 'a blanket is shaken' },
+    spit: { is: freesound('dev/352389', 'NPX Breath and Spit %22tuh%22 2.wav', 'noahpardo', 'CC0'), words: 'somebody spits' },
+    jump: { is: freesound('dev/422419', 'Jump end.wav', 'BehanSean', 'CC0'), words: 'somebody lands on his feet' },
+    grass: { is: freesound('dev/335176', 'Walking_Grass.wav', 'jorgepotter', 'CC0'), like: 'footsteps in grass', lufs: -32, cuts: [[1.98, 2.36], [2.36, 3], [3.11, 3.45], [4.85, 5.31]] },
+    boards: { is: freesound('dev/168258', 'Footsteps on Wood', 'gmarchisio', 'CC0'), like: 'footsteps on a wooden floor', lufs: -32, cuts: [[0.08, 0.5], [0.81, 1.14], [1.38, 1.65], [2.03, 2.29], [4, 4.39]] },
+  },
+  music: {
+    "village": { is: incompetech("The Britons"), words: "an old tune in the village", beat: 180, cuts: [[0, 64]] },
+    "court": { is: incompetech("Sinfonia Number 5"), words: "stuffy music for a court", cuts: [[0, 60]] },
+    "lively": { is: incompetech("Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049"), words: "off on an errand", cuts: [[0, 60]] },
+  },
+};

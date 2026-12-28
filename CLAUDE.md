@@ -49,7 +49,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 The shared base (hotspots, inventory, dialogue, saves, hints) is the repository `adventure-engine`, here as the git submodule `src/engine`. It has its own README, CLAUDE.md, tests and versions. Read `src/engine/CLAUDE.md` before changing anything there. Nothing of this game goes into it: no story, no names, no texts, not even as an example.
 
 1. **The engine is always pushed before the game.** Otherwise the game points at a commit that nobody else can get. `git config push.recurseSubmodules check` makes git refuse the wrong order. Set it in every new clone.
-2. **The game is locked to a version.** The submodule stands on a commit with a version tag, never on whatever is newest. Now: `v0.4.0`.
+2. **The game is locked to a version.** The submodule stands on a commit with a version tag, never on whatever is newest. Now: `v0.5.0`.
 3. **An update is accepted only when the tests and the play-through succeed with it.** Until then the game stays on the version it has.
 4. **A new version must not break the other game.** Before a version is tagged, run the tests and the play-through of `a-hundred-years-of-night` with it too.
 

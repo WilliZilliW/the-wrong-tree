@@ -6,9 +6,13 @@ Everything that was not made for this game gets a line here, with source and lic
 |---|---|---|---|
 | Phaser 4 | https://phaser.io, npm `phaser` | MIT | The picture on the screen |
 | Adventure engine | https://github.com/WilliZilliW/adventure-engine | Our own | Everything under the story |
-| FLUX.2 klein 4B, by Black Forest Labs | https://huggingface.co/black-forest-labs/FLUX.2-klein-4B | Apache-2.0 | The look "Painted": a tool, run on our own computer. It paints over our own drawings. The model does not come with the game |
+| FLUX.2 klein 4B, by Black Forest Labs | https://huggingface.co/black-forest-labs/FLUX.2-klein-4B | Apache-2.0 | The look "Painted", and the paintings in `art/film/`, which are not in the game yet: a tool, run on our own computer. It paints over our own drawings. The model does not come with the game |
 
-There are no fonts and no sounds in the game yet. The text uses the book fonts of the computer it is played on.
+There are no fonts in the game. The text uses the book fonts of the computer it is played on.
+
+## Sounds and music
+
+Recordings by the people in [art/recordings/SOURCES.md](art/recordings/SOURCES.md), each with its page, its licence and what it is in the game. `npm run sounds` fetches them and writes the list. The same names stand on the last page of the game and in its settings, because CC BY asks for that.
 
 ## The look "Engraved"
 

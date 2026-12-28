@@ -96,9 +96,11 @@ describe.each(arts.map((art) => [art.look.name, art] as const))('the look "%s"',
   });
 
   it('has a picture of every place', () => {
+    const english = { language: 'en', say: (text: string) => text };
     for (const view of ['meadow', 'court', 'waiting', 'road', 'end']) {
-      const { passes } = art.paint({ view } as never);
-      expect(passes.picture?.length, view).toBeGreaterThan(0);
+      expect(art.paint({ view } as never, undefined, english)?.passes.picture?.length, view).toBeGreaterThan(
+        0,
+      );
     }
   });
 });

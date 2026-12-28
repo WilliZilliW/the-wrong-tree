@@ -18,7 +18,7 @@ function play(steps: Step[], from?: S): { state: S; said: string[]; cues: string
   for (const step of steps) {
     let action: Action;
     if ('say' in step) {
-      const option = talkOptions(game, state).findIndex((o) => o.text.startsWith(step.say));
+      const option = talkOptions(game, state).findIndex((o) => String(o.text).startsWith(step.say));
       if (option < 0)
         throw new Error(`Cannot say ${step.say}: ${talkOptions(game, state).map((o) => o.text)}`);
       action = { type: 'choose', option };

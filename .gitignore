@@ -10,3 +10,11 @@ screenshots/
 # The scans and the drawings that the art is made from. The scripts in art/ fetch or make them again.
 art/engraved/sources/
 art/painted/sources/
+art/film/sources/
+art/film/jobs.json
+art/film/earlier/
+
+# Large, and fetched again by `npm run sounds`. What the game plays is in public/.
+art/recordings/*
+!art/recordings/SOURCES.md
+art/sounds.html
