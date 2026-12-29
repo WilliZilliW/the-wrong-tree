@@ -6,6 +6,8 @@ Eleven pictures for the drawn look of the opening scene, to be painted on a comp
 - `jobs.json` has for each picture the drawing (`images`), the words (`prompt`), the size and a first seed. `out` is the name of the finished picture.
 - `earlier/film-climb-look-klein-4b.webp` is what the small model FLUX.2 klein 4B made of the first one, on a computer without a graphics card. The new ones have to be better than that.
 
+**All eleven are not painted from these drawings.** Decided on 29 December 2026: their eyes are drawn from the front, and their nose and chin from the side. Each is drawn again first, one figure at a time, and the drawing is approved before anything is painted from it. From the side the whole figure, and not only the face, is turned 30 to 45 degrees towards the player: chest, buttons and both shoulders are seen, the farther eye is narrower and close to the edge of the face, nose and mouth lie inside the face and turn the same way as the eyes, and only the nearer ear is seen. The angle is the same in every position. The words in `jobs.json` say so already.
+
 ## The model
 
 - Free, runs on this computer, and its licence allows a game that is given out or sold. Read the licence on the model's own page before downloading, and write it down. No paid services and no new subscriptions.
