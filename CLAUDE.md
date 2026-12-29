@@ -1,6 +1,6 @@
 # The Wrong Tree: plan
 
-Working title. The game, code, comments and docs are in English. Talk with Vili in Finnish.
+Working title. The game, code, comments and docs are in English. Talk with the maker in Finnish.
 
 ## Quality before speed
 
@@ -11,7 +11,7 @@ The end result matters more than finishing quickly. Take no shortcuts, however m
 - Placeholders are allowed only as a step on the way. Mark each one and keep a list until it is replaced.
 - Say plainly what is unfinished, untested or not good enough. Never call partial work done.
 - Before calling something done, play it through in a browser, look at it critically and fix what falls short.
-- If a real compromise seems necessary, ask Vili first.
+- If a real compromise seems necessary, ask the maker first.
 
 ## The game
 
@@ -42,7 +42,7 @@ Done when the scene can be played start to finish in a desktop browser. Placehol
 - The hero is Nicholas Climb. The name nods to the book's hero without naming him. Running joke: he introduces himself with dignity ("Climb. Nicholas Climb.") and the trees hear a threat.
 - Developed in parallel with `a-hundred-years-of-night`. Both games use the same engine, which is a repository of its own (see "The engine").
 - The repository is public. Commits are made as `WilliZilliW` with GitHub's hidden address, set in this repository's own git config, never with a work address or any other name, also not as a co-author in the message. The submodule `src/engine` has a git config of its own: check both in a new clone with `git config --local user.email`.
-- Test versions are published on GitHub Pages, in the same way as `a-hundred-years-of-night`. Decided by Vili on 28 December 2026.
+- Test versions are published on GitHub Pages, in the same way as `a-hundred-years-of-night`. Decided by the maker on 28 December 2026.
 
 ## The engine
 
@@ -109,7 +109,7 @@ What this means in practice:
 The rules for puzzles, structure, interface, texts, hints and access are in `src/engine/docs/game-design.md`. Read them before designing or building anything, and refer to them by number. On top of them, in this game:
 
 - A wrong solution always earns a joke, never just "that doesn't work".
-- Two carried items can be used on each other only when they are meant to be combined. A click on any other item takes that one in the hand, without a joke. Decided by Vili on 28 December 2026.
+- Two carried items can be used on each other only when they are meant to be combined. A click on any other item takes that one in the hand, without a joke. Decided by the maker on 28 December 2026.
 - What a text says has happened to a thing is seen in its picture, in the scene and in the inventory.
 - Puzzle logic is odd but consistent: the clue is always visible before the solution.
 - No pixel hunting: hotspots are generous and their name shows beside the cursor on hover, without a frame. One key shows them all with frames.

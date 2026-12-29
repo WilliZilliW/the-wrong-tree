@@ -1,6 +1,6 @@
 # The opening scene: plan
 
-**Status: approved by Vili on 28 December 2026.** Change the plan here first, then the code. What came out differently is under [As built](#as-built).
+**Status: approved by the maker on 28 December 2026.** Change the plan here first, then the code. What came out differently is under [As built](#as-built).
 
 Line numbers (l. 568) refer to `docs/source/holberg-klim-1845-en.txt`, and those with fi (fi l. 770) to `docs/source/holberg-klim-1884-fi.txt`. **[ours]** marks what the book does not have. Rule numbers (P1, S2) refer to `src/engine/docs/game-design.md`. Sample lines show the tone and are not final.
 
@@ -260,7 +260,7 @@ Where the scene differs from the plan above, and why.
 - **The storybook look** is painted after all: a free model runs on our own computer and paints over our drawings. See `CREDITS.md` and `art/painted/paint.py`.
 - **Three answers or more** stand in two columns, so that they do not cover the faces of those who are talking.
 - **What a text says has happened is seen.** The cake has one bite, then the bull's as well, and on the table of exhibits also that of the expert who tasted it, in the scene and in the pocket.
-- **Two carried things** can be used on each other only if they are meant to be, and in this scene none are: everything is solved on a place or a person. A click on another thing takes that one in the hand. There were jokes for every pair at first, but they promised something that never came of it. Decided by Vili on 28 December 2026.
+- **Two carried things** can be used on each other only if they are meant to be, and in this scene none are: everything is solved on a place or a person. A click on another thing takes that one in the hand. There were jokes for every pair at first, but they promised something that never came of it. Decided by the maker on 28 December 2026.
 - **The sounds** are recordings by real people, chosen in `art/sounds.ts`. They follow the logic of the land: trees creak instead of rustling their clothes, nobody hears a tree walk, and only the hero and the bull have feet that make a noise. Music begins when the bull has been insulted, not before. In court it is stiff and quiet, and on the road it is in a hurry. A model that listens put the recordings in order, and no person has gone through them yet.
 - **The last page** tells what became of everybody. It can be shut, because the signpost and the constable still have something to say.
 - **The looks** were compared in [style-test.md](style-test.md).

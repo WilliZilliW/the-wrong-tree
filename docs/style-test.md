@@ -2,7 +2,7 @@
 
 The same scene in three looks. In the game the button in the upper right corner, or the key L, goes from one to the next at any moment. The rules, the texts, the people and their movements are the same in all of them.
 
-**The choice is Vili's and has not been made.** This page says what was learned while making them. To look at the figures one by one, run `npm run dev` and open `/tests/sheet/?look=engraved`, `?look=painted` or `?look=drawn`, with `&moods=hero` for the faces and `&move=hero.climb` for a movement.
+**The choice is the maker's and has not been made.** This page says what was learned while making them. To look at the figures one by one, run `npm run dev` and open `/tests/sheet/?look=engraved`, `?look=painted` or `?look=drawn`, with `&moods=hero` for the faces and `&move=hero.climb` for a movement.
 
 ## The same moments side by side
 
