@@ -66,6 +66,7 @@ If `src/engine` is empty: `git submodule update --init`. Do not run `npm install
 
 - Goal: graphics are a main selling point. High-quality, detailed scenes with one consistent style.
 - Decided by the maker on 29 December 2026: **in the view from the side the whole figure, and not only the face, is turned 30 to 45 degrees towards the player**, at the same angle in every position, also in walking. The chest, both shoulders and both eyes are seen, the farther eye is narrower, nose and mouth lie inside the face, and only the nearer ear is seen. Views from the front and from behind stay as they are. Nothing is painted from an older drawing. One figure at a time is drawn again, and the maker approves the drawing before it is painted. A figure does things with the same hand whichever way it looks: the right one, unless it is left-handed.
+- Decided by the maker on 29 December 2026: **nothing is turned over.** Every figure that is painted gets pictures of its own for looking to the left: every position and every face. So the pocket stays on its hip and everybody does things with the same hand. In the engine that is `bothWays` (`src/engine/docs/art.md`). A figure gets it when it is drawn again, and until all its pictures to the left are there it is turned over as before.
 - Every scene is built in layers so it can have depth, light and ambient movement.
 - Art loads per chapter so the browser game still starts fast.
 - Art is made with AI, without new subscriptions or paid APIs. Use free tools only.

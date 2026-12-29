@@ -82,5 +82,6 @@ A mixture is also possible, since the looks share the same skeletons: engraved p
 - The things in the pocket look the same in all three looks. They are drawn by code.
 - The scales, the pens and the smallest things are simpler than the figures around them.
 - The hero is only seen from the side. When he turns he is mirrored, so his parting and his buttons change sides.
+  Decided since then, on 29 December 2026: nobody who is painted is turned over, and each gets pictures of its own to the left.
 - The sounds are the same in all looks. The engraved one could have drier ones.
 - Everything has been looked at on a computer without a graphics card, in pictures and slowed-down films. How smooth the movement is on an ordinary computer has not been seen by anybody yet.
