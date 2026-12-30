@@ -26,7 +26,7 @@ Eleven pictures for the drawn look of the opening scene, to be painted on a comp
 7. The trees are living trees with a face in the bark, dignified and funny. They are not people in tree costumes.
 8. The background is one even light colour, because it is cut away. Another colour than in the drawing, faint stains and a grey shadow under the feet are no reason to throw a picture away: the tool that cuts it out takes care of them. What does harm is a background in the same colour as something at the edge of a figure, such as the white stockings, the pearls or the silver bark, and a shadow that hides the feet.
 
-Make at least eight of each with different seeds. Put them on one page, look at them large, and throw away what fails any point above. If none is left, change the words or the strength, and try again. If the drawing itself is the fault, say so: it is made by code and can be changed.
+Make at least eight of each with different seeds. Put them on one page, look at them large, and throw away what fails any point above. **Look only at what the game will use of the picture**: of a place all of it, of a page with figures or things only these, without the paper and the shadow, and of the later pages with positions only the body, because every position gets the head of this first page. What is cut away can not make a picture bad. If none is left, change the words or the strength, and try again. If the drawing itself is the fault, say so: it is made by code and can be changed.
 
 ## What comes back
 
